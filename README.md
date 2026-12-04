@@ -26,8 +26,10 @@ record and every case. The condition limits are the utility's own rules for this
 adapted from public practice (IEEE C57.104 and IEC 60599 for dissolved gas analysis, ISO 20816
 and ISO 8528-9 for vibration); they are not engineering guidance.
 
-The benchmark and its results on Thunk.AI are described in Thunk.AI's article *AI Reliability for
-Field Equipment Maintenance* (December 2026).
+The benchmark and its results on Thunk.AI are described in Thunk.AI's article
+[*AI Reliability for Field Equipment Maintenance*](https://www.thunk.ai/ai-automation/ai-reliability/the-hifi-benchmark-for-field-equipment-maintenance)
+(December 2026), and every case's result is on the
+[benchmark results page](https://docs.thunk.ai/benchmarks/field-maintenance-benchmark-2026-12/results.html).
 
 ## assets/runtime
 
