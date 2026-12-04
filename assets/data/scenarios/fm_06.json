@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_06",
+  "agent_identity": "fm_06",
+  "description": "The control cabinet heater on CB-LVL-145-3 is cold and there is condensation on the inside of the cabinet door. Also, th",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1106",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "CB-LVL-145-3",
+        "Message": "The control cabinet heater on CB-LVL-145-3 is cold and there is condensation on the inside of the cabinet door. Also, the breaker took two attempts to close this morning and the mechanism sounds sluggish.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-LVL-145-3",
+        "asset_class": "CB",
+        "kind": "Service ticket",
+        "FaultCode": "CB-MECH-FAIL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Normal",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-CB-MECH-SERVICE",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 4,
+        "Priority": "P2",
+        "DueBy": "2026-11-30",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Two problems: the slow mechanism (Critical) outranks the heater (Low), although the heater is reported first.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

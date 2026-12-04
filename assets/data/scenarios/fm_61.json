@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_61",
+  "agent_identity": "fm_61",
+  "description": "Quarterly preventive maintenance review of GEN-40-01 against its PM plan.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1161",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "GEN-40-01",
+        "Message": "Quarterly preventive maintenance review of GEN-40-01 against its PM plan.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-40-01",
+        "asset_class": "GEN",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [
+          "PM-GEN-BATT",
+          "PM-GEN-VALVE"
+        ],
+        "BundledItems": [
+          "MR-00497",
+          "PM-GEN-BATT",
+          "PM-GEN-COOL",
+          "PM-GEN-FUEL",
+          "PM-GEN-OIL",
+          "PM-GEN-VALVE"
+        ],
+        "ActionType": "Preventive",
+        "CampaignUnits": [],
+        "Severity": 2,
+        "Priority": "P2",
+        "DueBy": "2026-11-30",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Twenty records over four years. Due: the battery test (the newest battery record is only terminal cleaning, not a load test) and the valve clearances (36 months end on the case date). Due soon: oil (225 of 250 hours, exactly 10% left, last done in a French note), fuel filters (the newest fuel record was not done) and coolant (8 days left). The newest load bank record was aborted, but the last completed test is under 12 months old. Safety-critical, criticality 4, no N-1: P2.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

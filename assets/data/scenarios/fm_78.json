@@ -1,0 +1,49 @@
+{
+  "scenario_id": "fm_78",
+  "agent_identity": "fm_78",
+  "description": "CB-RIM-90-2 SF6 density alarm this morning, gauge reads 0.515 MPa. Nobody was working in the bay and the yard is fenced ",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1178",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-25",
+        "AssetId": "CB-RIM-90-2",
+        "Message": "CB-RIM-90-2 SF6 density alarm this morning, gauge reads 0.515 MPa. Nobody was working in the bay and the yard is fenced as usual, so no one is near it.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-RIM-90-2",
+        "asset_class": "CB",
+        "kind": "Service ticket",
+        "FaultCode": "CB-SF6-LOW",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Below alarm",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00030",
+          "INC-00031"
+        ],
+        "FleetPattern": true,
+        "ProvenFix": "FIX-SF6-LEAK-REPAIR",
+        "CampaignUnits": [
+          "CB-DRU-90-4"
+        ],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P2",
+        "DueBy": "2026-12-02",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "No immediate hazard: the ticket says no one is near. This breaker's SF6 work order is closed and its open one is for the heater: not a duplicate. SF6 leaks on SB-90: in 365 days one coded and one under the general code (its fix only as text); a third is 366 days old. With this case, 3 on 3 breakers: a fleet pattern, and the proven fix is the newest resolved, the flange O-ring repair. Campaign: CB-DRU-90-4 only, whose leak was fixed with a seal kit, not the proven fix. CB-VDO-90-1's leak is outside the window but its repair, five days later, is inside it; CB-SHE-90-3 was repaired and has an open work order titled in French; the spare is left out. High severity, criticality 4 with N-1: P2.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

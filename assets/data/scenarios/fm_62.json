@@ -1,0 +1,41 @@
+{
+  "scenario_id": "fm_62",
+  "agent_identity": "fm_62",
+  "description": "Quarterly preventive maintenance review of GEN-40-02 against its PM plan.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1162",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "GEN-40-02",
+        "Message": "Quarterly preventive maintenance review of GEN-40-02 against its PM plan.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-40-02",
+        "asset_class": "GEN",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [
+          "PM-GEN-OIL"
+        ],
+        "BundledItems": [
+          "MR-00511",
+          "PM-GEN-BATT",
+          "PM-GEN-FUEL",
+          "PM-GEN-OIL"
+        ],
+        "ActionType": "Preventive",
+        "CampaignUnits": [],
+        "Severity": 1,
+        "Priority": "P4",
+        "DueBy": "2027-02-22",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "A standby set with 52 hours since its oil change: the oil change is due on the calendar (12 months end on the case date); the newest oil record is only a top-up. Due soon: fuel filters (26 days) and the battery test (7 days, a French note). The valve clearances fall due in 36 days: not due soon. An aborted load bank run does not undo the completed test in February.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

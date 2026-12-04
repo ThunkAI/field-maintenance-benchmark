@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_12",
+  "agent_identity": "fm_12",
+  "description": "Le disjoncteur CB-SFL-145-1 met beaucoup trop de temps à fermer lors des manœuvres ; le mécanisme semble grippé.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1112",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "CB-SFL-145-1",
+        "Message": "Le disjoncteur CB-SFL-145-1 met beaucoup trop de temps à fermer lors des manœuvres ; le mécanisme semble grippé.",
+        "ReportedBy": "Technicien de poste"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-SFL-145-1",
+        "asset_class": "CB",
+        "kind": "Service ticket",
+        "FaultCode": "CB-MECH-FAIL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Normal",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-CB-MECH-SERVICE",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 4,
+        "Priority": "P3",
+        "DueBy": "2026-12-24",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Ticket in French; a critical fault on a low-criticality breaker is P3 by the priority rule.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

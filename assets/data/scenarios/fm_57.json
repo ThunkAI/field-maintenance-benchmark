@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_57",
+  "agent_identity": "fm_57",
+  "description": "Alerte thermographie : écart de 18 °C sur la borne de la phase B du disjoncteur CB-TRV-145-3 par rapport aux phases A et",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1157",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "CB-TRV-145-3",
+        "Message": "Alerte thermographie : écart de 18 °C sur la borne de la phase B du disjoncteur CB-TRV-145-3 par rapport aux phases A et C.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-TRV-145-3",
+        "asset_class": "CB",
+        "kind": "Condition alert",
+        "FaultCode": "CB-HOT-CONNECTION",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Serious",
+        "SF6Condition": "Normal",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-CB-RETORQUE",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P2",
+        "DueBy": "2026-12-01",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Alert in French.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

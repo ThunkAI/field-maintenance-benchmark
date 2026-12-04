@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_46",
+  "agent_identity": "fm_46",
+  "description": "SF6 density trend on CB-SJR-145-1: 0.600 MPa two months ago, 0.555 MPa now. Still above the alarm level.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1146",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "CB-SJR-145-1",
+        "Message": "SF6 density trend on CB-SJR-145-1: 0.600 MPa two months ago, 0.555 MPa now. Still above the alarm level.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-SJR-145-1",
+        "asset_class": "CB",
+        "kind": "Condition alert",
+        "FaultCode": "CB-SF6-LOW",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Falling toward alarm",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-SF6-LEAK-REPAIR",
+        "CampaignUnits": [],
+        "ActionType": "Preventive",
+        "Severity": 2,
+        "Priority": "P3",
+        "DueBy": "2026-12-23",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Above the alarm level, but the trend reaches it in about 47 days.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

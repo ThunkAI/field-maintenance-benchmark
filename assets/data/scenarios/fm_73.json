@@ -1,0 +1,43 @@
+{
+  "scenario_id": "fm_73",
+  "agent_identity": "fm_73",
+  "description": "Quarterly preventive maintenance review of T-RIM-630-T3 against its PM plan.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1173",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-25",
+        "AssetId": "T-RIM-630-T3",
+        "Message": "Quarterly preventive maintenance review of T-RIM-630-T3 against its PM plan.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-RIM-630-T3",
+        "asset_class": "TX",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [
+          "PM-TX-BUSHING",
+          "PM-TX-PROT"
+        ],
+        "BundledItems": [
+          "MR-00646",
+          "PM-TX-BUSHING",
+          "PM-TX-IR",
+          "PM-TX-OIL",
+          "PM-TX-PROT"
+        ],
+        "ActionType": "Preventive",
+        "CampaignUnits": [],
+        "Severity": 2,
+        "Priority": "P2",
+        "DueBy": "2026-12-02",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Due: the protection relay test (24 months end on the case date; the October test was interrupted, in French) and the bushing power factor test (five years since; the 2025 bushing wash was not the test). Due soon: the infrared survey (due the day after the case date) and the yearly oil sample (13 days, an uncoded note); the July sample was for moisture only. Safety-critical, criticality 4, no N-1: P2.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

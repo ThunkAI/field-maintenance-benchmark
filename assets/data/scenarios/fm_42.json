@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_42",
+  "agent_identity": "fm_42",
+  "description": "DGA trend alert on T-SJR-315-T4: methane and ethylene up since the last sample. All gases are below their limits.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1142",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "T-SJR-315-T4",
+        "Message": "DGA trend alert on T-SJR-315-T4: methane and ethylene up since the last sample. All gases are below their limits.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-SJR-315-T4",
+        "asset_class": "TX",
+        "kind": "Condition alert",
+        "FaultCode": "TX-DGA-ABNORMAL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 2",
+        "DGAFaultType": "T2",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-TX-OIL-INVEST",
+        "CampaignUnits": [],
+        "ActionType": "Preventive",
+        "Severity": 2,
+        "Priority": "P3",
+        "DueBy": "2026-12-24",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Every gas is below its limit, but methane and ethylene rose more than 50% in three months: Status 2.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

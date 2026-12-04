@@ -1,0 +1,51 @@
+{
+  "scenario_id": "fm_07",
+  "agent_identity": "fm_07",
+  "description": "GEN-60-04 (NG-60B, 60 kW) is hard to start, then power drops and it stalls when the load goes above 40 kW.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1107",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "GEN-60-04",
+        "Message": "GEN-60-04 (NG-60B, 60 kW) is hard to start, then power drops and it stalls when the load goes above 40 kW.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-60-04",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-FUEL-INJ",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "A",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00001",
+          "INC-00002",
+          "INC-00003"
+        ],
+        "FleetPattern": true,
+        "ProvenFix": "FIX-INJ-PLUNGER",
+        "CampaignUnits": [
+          "GEN-60-03",
+          "GEN-60-05"
+        ],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P3",
+        "DueBy": "2026-12-24",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Fleet pattern: the newest incident is filed under the general code with its fix only as text (the plunger), so GEN-60-03, repaired with a different fix, and GEN-60-05, which has not failed (its general-code incident is a coolant leak), need the campaign; GEN-60-06 is a spare.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

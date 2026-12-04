@@ -1,0 +1,47 @@
+{
+  "scenario_id": "fm_18",
+  "agent_identity": "fm_18",
+  "description": "GEN-25-22 will not crank again; the starter just clicks.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1118",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-25",
+        "AssetId": "GEN-25-22",
+        "Message": "GEN-25-22 will not crank again; the starter just clicks.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-25-22",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-START-ELEC",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "A",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00017",
+          "INC-00018"
+        ],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-START-RELAY",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 4,
+        "Priority": "P2",
+        "DueBy": "2026-12-02",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Three failures, but all on one set: not a fleet pattern.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

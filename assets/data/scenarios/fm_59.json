@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_59",
+  "agent_identity": "fm_59",
+  "description": "DGA alert on T-SFL-120-T1: online monitor reports methane 130 ppm.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1159",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-26",
+        "AssetId": "T-SFL-120-T1",
+        "Message": "DGA alert on T-SFL-120-T1: online monitor reports methane 130 ppm.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-SFL-120-T1",
+        "asset_class": "TX",
+        "kind": "Condition alert",
+        "FaultCode": "TX-DGA-ABNORMAL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 2",
+        "DGAFaultType": "PD",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-TX-OIL-INVEST",
+        "CampaignUnits": [],
+        "ActionType": "Preventive",
+        "Severity": 2,
+        "Priority": "P4",
+        "DueBy": "2027-02-24",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "The monitor's membrane was replaced and then calibrated (both written as work notes): its reading is valid.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

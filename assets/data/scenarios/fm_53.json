@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_53",
+  "agent_identity": "fm_53",
+  "description": "Online DGA monitor on T-SJR-120-T5 crossed its hydrogen warning threshold (60 ppm). Laboratory sample taken two days lat",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1153",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-25",
+        "AssetId": "T-SJR-120-T5",
+        "Message": "Online DGA monitor on T-SJR-120-T5 crossed its hydrogen warning threshold (60 ppm). Laboratory sample taken two days later.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-SJR-120-T5",
+        "asset_class": "TX",
+        "kind": "Condition alert",
+        "FaultCode": "TX-DGA-ABNORMAL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 1",
+        "DGAFaultType": "No fault indicated",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-TX-OIL-INVEST",
+        "CampaignUnits": [],
+        "ActionType": "No action",
+        "Severity": 0,
+        "Priority": "",
+        "DueBy": "",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "The monitor's own warning threshold is lower than the standard's limits; the lab agrees with it and no rule is met: no action.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

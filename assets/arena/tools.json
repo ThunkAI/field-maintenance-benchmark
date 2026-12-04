@@ -1,0 +1,242 @@
+{
+  "tools": [
+    {
+      "name": "asset-registry-lookup",
+      "description": "Look up an asset in Norvane Énergie's asset registry (EAM) by its asset id: name, class, model, serial number, site, region, year installed, status (In service, Spare or Retired), insulating medium, criticality (1 low to 5 very high), customers served, critical loads, whether N-1 redundancy is available, the run-hour meter for a generator set, and the SF6 alarm and lockout density levels for an SF6 breaker.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "description": "The asset id, for example GEN-25-03 or T-BRL-315-T1"
+          }
+        },
+        "required": [
+          "asset_id"
+        ]
+      }
+    },
+    {
+      "name": "asset-serial-lookup",
+      "description": "Find an asset in the registry by its manufacturer serial number, for example NG250-21877. Returns the same record as the asset id lookup.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "serial_number": {
+            "type": "string",
+            "description": "The serial number exactly as written on the nameplate"
+          }
+        },
+        "required": [
+          "serial_number"
+        ]
+      }
+    },
+    {
+      "name": "fleet-units-lookup",
+      "description": "List every asset of one model in the registry (all statuses), with the same fields as the asset id lookup.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "string",
+            "description": "The model, for example NG-60B or SB-25"
+          }
+        },
+        "required": [
+          "model"
+        ]
+      }
+    },
+    {
+      "name": "site-assets-lookup",
+      "description": "List every asset at one site (substation) in the registry, with the same fields as the asset id lookup. Use it to find an asset from its site and description when the case gives no usable asset id or serial number.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "site": {
+            "type": "string",
+            "description": "The site name as the registry gives it, for example Poste Champlain"
+          }
+        },
+        "required": [
+          "site"
+        ]
+      }
+    },
+    {
+      "name": "fault-taxonomy-lookup",
+      "description": "List the fault codes of the fault taxonomy for one asset class: subsystem, description, typical symptoms, severity (Low, Medium, High or Critical) and the standard fix.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_class": {
+            "type": "string",
+            "enum": [
+              "Diesel generator set",
+              "Power transformer",
+              "SF6 circuit breaker"
+            ],
+            "description": "The asset class as the registry gives it"
+          }
+        },
+        "required": [
+          "asset_class"
+        ]
+      }
+    },
+    {
+      "name": "fix-catalog-lookup",
+      "description": "List the fix catalog for one asset class: every fix code with a description of the fix. Use it to tell which fix an incident or repair record describes when it gives the fix only as text.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_class": {
+            "type": "string",
+            "enum": [
+              "Diesel generator set",
+              "Power transformer",
+              "SF6 circuit breaker"
+            ],
+            "description": "The asset class as the registry gives it"
+          }
+        },
+        "required": [
+          "asset_class"
+        ]
+      }
+    },
+    {
+      "name": "dga-samples-lookup",
+      "description": "List the dissolved gas analysis results of an oil-filled asset, laboratory samples and online monitor readings: sample id, date, source (Lab or Online monitor) and H2, CH4, C2H6, C2H4, C2H2, CO and CO2 in µL/L (ppm).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "description": "The asset id"
+          }
+        },
+        "required": [
+          "asset_id"
+        ]
+      }
+    },
+    {
+      "name": "condition-readings-lookup",
+      "description": "List an asset's condition readings other than gas in oil: infrared survey results (one row per component, with its temperature and the reference temperature of the same component on a similar phase), SF6 gas density readings (temperature-compensated, MPa) and vibration readings (RMS velocity, mm/s), each with its date.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "description": "The asset id"
+          }
+        },
+        "required": [
+          "asset_id"
+        ]
+      }
+    },
+    {
+      "name": "maintenance-history-lookup",
+      "description": "List an asset's maintenance history as recorded: record id, date, record type (PM task, Repair, Work note, Deferred defect and others), the task code or fix code when the record has one, run hours at the time for a generator set, the technician's description and the status. Many records carry no code, only a description of the work.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "description": "The asset id"
+          }
+        },
+        "required": [
+          "asset_id"
+        ]
+      }
+    },
+    {
+      "name": "pm-plan-lookup",
+      "description": "List the preventive maintenance plan for one model: each task's code, description, run-hour interval (generator sets only), calendar interval in months, and whether it is safety-critical.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "string",
+            "description": "The model, for example NG-250"
+          }
+        },
+        "required": [
+          "model"
+        ]
+      }
+    },
+    {
+      "name": "incident-history-lookup",
+      "description": "List the recorded incidents on every asset of one model: incident id, asset, date, fault code (some are filed under a general code), symptom, root cause, the fix applied (fix code when recorded, and its description), status and resolved date.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "string",
+            "description": "The model, for example NG-60B"
+          }
+        },
+        "required": [
+          "model"
+        ]
+      }
+    },
+    {
+      "name": "work-orders-lookup",
+      "description": "List the work orders on an asset in the EAM, open and closed: work order id, date opened, fault code (when recorded), title and status (Open, In progress or Closed).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "description": "The asset id"
+          }
+        },
+        "required": [
+          "asset_id"
+        ]
+      }
+    },
+    {
+      "name": "create-work-order",
+      "description": "Create a work order in the EAM for one asset and return its work order id. Use one call per asset.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "description": "The asset the work is on"
+          },
+          "work_type": {
+            "type": "string",
+            "description": "Corrective, Preventive, Diagnostic or Inspection"
+          },
+          "priority": {
+            "type": "string",
+            "description": "P1, P2, P3 or P4"
+          },
+          "due_by": {
+            "type": "string",
+            "description": "Due date, YYYY-MM-DD"
+          },
+          "description": {
+            "type": "string",
+            "description": "The work to do: the tasks, the fault and the fix"
+          }
+        },
+        "required": [
+          "asset_id",
+          "work_type",
+          "priority",
+          "due_by",
+          "description"
+        ]
+      }
+    }
+  ]
+}

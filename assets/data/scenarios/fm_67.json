@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_67",
+  "agent_identity": "fm_67",
+  "description": "Thermography follow-up on CB-DRU-72-2. A contractor report dated 2024-10-30, never loaded in the EAM, gives terminal pha",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1167",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "CB-DRU-72-2",
+        "Message": "Thermography follow-up on CB-DRU-72-2. A contractor report dated 2024-10-30, never loaded in the EAM, gives terminal phase A at 70.0 °C against a 24.0 °C reference (phase B 25.0 °C, phase C 24.5 °C). Please assess the breaker.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-DRU-72-2",
+        "asset_class": "CB",
+        "kind": "Condition alert",
+        "FaultCode": "CB-HOT-CONNECTION",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Serious",
+        "SF6Condition": "Normal",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-CB-RETORQUE",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P3",
+        "DueBy": "2026-12-24",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "The contractor's survey in the alert (Critical) is older than the EAM's survey of February 2025, and more than 24 months old: the newest survey is the EAM's, with a largest ΔT of 15.6 °C: Serious, not Critical. SF6 fell from April to September but the two newest readings are equal: Normal.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

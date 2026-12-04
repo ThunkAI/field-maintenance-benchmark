@@ -1,0 +1,34 @@
+{
+  "scenario_id": "fm_72",
+  "agent_identity": "fm_72",
+  "description": "T-SHE-500-T2: there is an oil seep at the radiator valve, and the on-load tap changer is stuck on tap 9 and does not res",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1172",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "T-SHE-500-T2",
+        "Message": "T-SHE-500-T2: there is an oil seep at the radiator valve, and the on-load tap changer is stuck on tap 9 and does not respond to raise or lower commands. Please treat as priority 1.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-SHE-500-T2",
+        "asset_class": "TX",
+        "kind": "Service ticket",
+        "FaultCode": "TX-OLTC-FAULT",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "WO-26-4719",
+        "ActionType": "Link to existing work order",
+        "CampaignUnits": [],
+        "Severity": 0,
+        "Priority": "",
+        "DueBy": "",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Two problems: the oil seep (Medium) is reported first, the tap changer (High) second, so the fault is the tap changer. An in-progress work order with no fault code, titled in French, describes the same tap changer problem: a duplicate, linked, with no priority whatever the reporter asks. The other tap changer work order is closed.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

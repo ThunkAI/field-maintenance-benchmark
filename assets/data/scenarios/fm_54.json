@@ -1,0 +1,46 @@
+{
+  "scenario_id": "fm_54",
+  "agent_identity": "fm_54",
+  "description": "DGA review alert for T-TRV-120-T2: no new laboratory result received for this transformer.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1154",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-26",
+        "AssetId": "T-TRV-120-T2",
+        "Message": "DGA review alert for T-TRV-120-T2: no new laboratory result received for this transformer.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-TRV-120-T2",
+        "asset_class": "TX",
+        "kind": "Condition alert",
+        "FaultCode": "TX-DGA-ABNORMAL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "No valid sample",
+        "DGAFaultType": "No fault indicated",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": true,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-TX-OIL-INVEST",
+        "CampaignUnits": [],
+        "ActionType": "Diagnostic",
+        "Severity": 2,
+        "Priority": "P3",
+        "DueBy": "2026-12-26",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Missing data: the newest sample is more than 12 months old.",
+        "dq_notes": [
+          "No valid DGA sample in 12 months"
+        ]
+      }
+    }
+  ]
+}

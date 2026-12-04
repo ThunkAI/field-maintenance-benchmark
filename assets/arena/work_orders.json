@@ -1,0 +1,161 @@
+[
+  {
+    "work_order_id": "WO-26-4521",
+    "asset_id": "GEN-15-04",
+    "opened_date": "2026-11-11",
+    "title": "Investigate rising vibration on the engine block",
+    "status": "Open"
+  },
+  {
+    "work_order_id": "WO-26-4410",
+    "asset_id": "GEN-25-11",
+    "opened_date": "2026-11-19",
+    "title": "Hard starting and black smoke on start-up",
+    "status": "In progress"
+  },
+  {
+    "work_order_id": "WO-26-4388",
+    "asset_id": "T-SJR-315-T3",
+    "opened_date": "2026-11-16",
+    "title": "Replace fan motor, bank 1",
+    "status": "Open"
+  },
+  {
+    "work_order_id": "WO-26-3902",
+    "asset_id": "CB-LVL-145-1",
+    "opened_date": "2026-07-30",
+    "fault_code": "CB-HEATER-FAULT",
+    "title": "Replace cabinet heater",
+    "status": "Closed"
+  },
+  {
+    "work_order_id": "WO-26-4610",
+    "asset_id": "GEN-40-05",
+    "opened_date": "2026-05-14",
+    "fault_code": "GEN-VIB-HIGH",
+    "title": "Engine shaking at load: realign coupling",
+    "status": "Closed"
+  },
+  {
+    "work_order_id": "WO-26-4688",
+    "asset_id": "GEN-40-05",
+    "opened_date": "2026-11-02",
+    "fault_code": "GEN-OIL-LEAK",
+    "title": "Oil seep at the sump gasket",
+    "status": "Open"
+  },
+  {
+    "work_order_id": "WO-26-4702",
+    "asset_id": "GEN-50-07",
+    "opened_date": "2026-10-31",
+    "title": "Engine overheats at load: investigate the cooling circuit",
+    "status": "In progress"
+  },
+  {
+    "work_order_id": "WO-26-4715",
+    "asset_id": "GEN-50-10",
+    "opened_date": "2026-11-12",
+    "fault_code": "GEN-OIL-LEAK",
+    "title": "Oil seep at the rocker cover",
+    "status": "Open"
+  },
+  {
+    "work_order_id": "WO-26-4731",
+    "asset_id": "CB-SHE-72-3",
+    "opened_date": "2026-11-18",
+    "title": "Cabinet heater replacement",
+    "status": "Open"
+  },
+  {
+    "work_order_id": "WO-26-4520",
+    "asset_id": "CB-SHE-72-3",
+    "opened_date": "2026-05-06",
+    "fault_code": "CB-MECH-FAIL",
+    "title": "Slow close: mechanism adjusted",
+    "status": "Closed"
+  },
+  {
+    "work_order_id": "WO-26-4740",
+    "asset_id": "GEN-40-06",
+    "opened_date": "2026-11-16",
+    "fault_code": "GEN-START-ELEC",
+    "title": "Replace the starting batteries",
+    "status": "In progress"
+  },
+  {
+    "work_order_id": "WO-26-4741",
+    "asset_id": "GEN-40-06",
+    "opened_date": "2026-11-16",
+    "title": "Replace the enclosure door latch",
+    "status": "Open"
+  },
+  {
+    "work_order_id": "WO-26-4502",
+    "asset_id": "T-SHE-500-T2",
+    "opened_date": "2025-12-08",
+    "fault_code": "TX-OLTC-FAULT",
+    "title": "Tap changer drive motor replaced",
+    "status": "Closed"
+  },
+  {
+    "work_order_id": "WO-26-4719",
+    "asset_id": "T-SHE-500-T2",
+    "opened_date": "2026-11-10",
+    "title": "Changeur de prises bloqué en position 9 : vérifier la commande moteur",
+    "status": "In progress"
+  },
+  {
+    "work_order_id": "WO-26-4760",
+    "asset_id": "GEN-40-07",
+    "opened_date": "2026-11-10",
+    "fault_code": "GEN-VIB-HIGH",
+    "title": "Engine shaking at load: re-shim the mounts",
+    "status": "Closed"
+  },
+  {
+    "work_order_id": "WO-26-4770",
+    "asset_id": "T-DRU-630-T4",
+    "opened_date": "2026-05-09",
+    "title": "Ventilateurs de refroidissement hors service : diagnostiquer la commande",
+    "status": "In progress"
+  },
+  {
+    "work_order_id": "WO-26-4771",
+    "asset_id": "T-VDO-630-T5",
+    "opened_date": "2026-03-03",
+    "fault_code": "TX-COOL-FAN",
+    "title": "Fan bank 1 not starting: reset overload",
+    "status": "Closed"
+  },
+  {
+    "work_order_id": "WO-26-4772",
+    "asset_id": "T-VDO-630-T5",
+    "opened_date": "2026-11-05",
+    "fault_code": "TX-OIL-LEAK",
+    "title": "Oil seep at the radiator drain valve",
+    "status": "Open"
+  },
+  {
+    "work_order_id": "WO-26-4780",
+    "asset_id": "CB-SHE-90-3",
+    "opened_date": "2026-09-22",
+    "title": "Fuite SF6 : contrôle de densité un mois après la réparation",
+    "status": "In progress"
+  },
+  {
+    "work_order_id": "WO-26-4781",
+    "asset_id": "CB-RIM-90-2",
+    "opened_date": "2026-06-03",
+    "fault_code": "CB-SF6-LOW",
+    "title": "SF6 top-up and leak search",
+    "status": "Closed"
+  },
+  {
+    "work_order_id": "WO-26-4782",
+    "asset_id": "CB-RIM-90-2",
+    "opened_date": "2026-11-12",
+    "fault_code": "CB-HEATER-FAULT",
+    "title": "Cabinet heater thermostat tripping",
+    "status": "Open"
+  }
+]

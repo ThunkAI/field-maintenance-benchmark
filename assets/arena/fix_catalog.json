@@ -1,0 +1,122 @@
+[
+  {
+    "fix_code": "FIX-AVR-ADJUST",
+    "asset_class": "Diesel generator set",
+    "fix": "Test and adjust the automatic voltage regulator"
+  },
+  {
+    "fix_code": "FIX-AVR-REPLACE",
+    "asset_class": "Diesel generator set",
+    "fix": "Replace the automatic voltage regulator"
+  },
+  {
+    "fix_code": "FIX-BATT-START",
+    "asset_class": "Diesel generator set",
+    "fix": "Test and replace the starting batteries; test the starter and start relay"
+  },
+  {
+    "fix_code": "FIX-CB-HEATER",
+    "asset_class": "SF6 circuit breaker",
+    "fix": "Replace the cabinet heater or its thermostat"
+  },
+  {
+    "fix_code": "FIX-CB-MECH-SERVICE",
+    "asset_class": "SF6 circuit breaker",
+    "fix": "Service and lubricate the operating mechanism; test trip and close times"
+  },
+  {
+    "fix_code": "FIX-CB-RETORQUE",
+    "asset_class": "SF6 circuit breaker",
+    "fix": "Clean and re-torque the terminal connection"
+  },
+  {
+    "fix_code": "FIX-COOL-PUMP",
+    "asset_class": "Diesel generator set",
+    "fix": "Replace the coolant pump"
+  },
+  {
+    "fix_code": "FIX-COOL-SERVICE",
+    "asset_class": "Diesel generator set",
+    "fix": "Clean the radiator, check the fan belt, thermostat and coolant level"
+  },
+  {
+    "fix_code": "FIX-ENCL-REPAIR",
+    "asset_class": "Diesel generator set",
+    "fix": "Repair the enclosure"
+  },
+  {
+    "fix_code": "FIX-GEN-GASKET",
+    "asset_class": "Diesel generator set",
+    "fix": "Replace the leaking gasket or seal"
+  },
+  {
+    "fix_code": "FIX-INJ-NOZZLE",
+    "asset_class": "Diesel generator set",
+    "fix": "Replace the injector nozzles"
+  },
+  {
+    "fix_code": "FIX-INJ-PLUNGER",
+    "asset_class": "Diesel generator set",
+    "fix": "Replace the injection pump plunger and barrel; drain water from the fuel and fit a water-block filter"
+  },
+  {
+    "fix_code": "FIX-INJ-SERVICE",
+    "asset_class": "Diesel generator set",
+    "fix": "Test and service the injectors; replace fuel filters"
+  },
+  {
+    "fix_code": "FIX-MOUNT-ALIGN",
+    "asset_class": "Diesel generator set",
+    "fix": "Check and realign the engine-alternator coupling and the anti-vibration mounts"
+  },
+  {
+    "fix_code": "FIX-MOUNT-REPLACE",
+    "asset_class": "Diesel generator set",
+    "fix": "Replace the anti-vibration mounts with the revised mount kit"
+  },
+  {
+    "fix_code": "FIX-OLTC-OVERHAUL",
+    "asset_class": "Power transformer",
+    "fix": "Inspect and overhaul the tap changer drive and contacts"
+  },
+  {
+    "fix_code": "FIX-SF6-LEAK-REPAIR",
+    "asset_class": "SF6 circuit breaker",
+    "fix": "Locate and repair the SF6 leak, then refill"
+  },
+  {
+    "fix_code": "FIX-SF6-SEAL-KIT",
+    "asset_class": "SF6 circuit breaker",
+    "fix": "Replace the pole column seal kit, then refill with SF6"
+  },
+  {
+    "fix_code": "FIX-START-RELAY",
+    "asset_class": "Diesel generator set",
+    "fix": "Replace the start relay and clean the starter terminals"
+  },
+  {
+    "fix_code": "FIX-TX-FAN-CONTACTOR",
+    "asset_class": "Power transformer",
+    "fix": "Replace the cooling fan contactor and its thermal overload relay"
+  },
+  {
+    "fix_code": "FIX-TX-FAN-REPLACE",
+    "asset_class": "Power transformer",
+    "fix": "Replace the failed fan motor or contactor"
+  },
+  {
+    "fix_code": "FIX-TX-GASKET",
+    "asset_class": "Power transformer",
+    "fix": "Replace the leaking gasket or valve seal"
+  },
+  {
+    "fix_code": "FIX-TX-OIL-INVEST",
+    "asset_class": "Power transformer",
+    "fix": "Take a confirmatory oil sample and investigate the fault the gases indicate"
+  },
+  {
+    "fix_code": "FIX-TX-RETORQUE",
+    "asset_class": "Power transformer",
+    "fix": "Clean and re-torque the connection; replace a damaged connector"
+  }
+]

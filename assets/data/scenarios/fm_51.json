@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_51",
+  "agent_identity": "fm_51",
+  "description": "Vibration trend on GEN-25-45: 5.8 mm/s two months ago, 8.6 mm/s now (zone B).",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1151",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "GEN-25-45",
+        "Message": "Vibration trend on GEN-25-45: 5.8 mm/s two months ago, 8.6 mm/s now (zone B).",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-25-45",
+        "asset_class": "GEN",
+        "kind": "Condition alert",
+        "FaultCode": "GEN-VIB-HIGH",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "B",
+        "VibrationTrending": true,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-MOUNT-ALIGN",
+        "CampaignUnits": [],
+        "ActionType": "Preventive",
+        "Severity": 2,
+        "Priority": "P4",
+        "DueBy": "2027-02-21",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Still zone B, but the trend reaches zone C in about 51 days.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

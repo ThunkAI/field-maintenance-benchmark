@@ -1,0 +1,50 @@
+{
+  "scenario_id": "fm_77",
+  "agent_identity": "fm_77",
+  "description": "Poste Val-d'Or, the NX-630 transformer (tag reads T-VDO-630-1): the cooling fans are not running on auto or manual and t",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1177",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "T-VDO-630-1",
+        "Message": "Poste Val-d'Or, the NX-630 transformer (tag reads T-VDO-630-1): the cooling fans are not running on auto or manual and top-oil temperature is 88 °C and climbing.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-VDO-630-T5",
+        "asset_class": "TX",
+        "kind": "Service ticket",
+        "FaultCode": "TX-COOL-FAN",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 1",
+        "DGAFaultType": "No fault indicated",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00027",
+          "INC-00028"
+        ],
+        "FleetPattern": true,
+        "ProvenFix": "FIX-TX-FAN-CONTACTOR",
+        "CampaignUnits": [
+          "T-DRU-630-T9",
+          "T-SHE-630-T6"
+        ],
+        "ActionType": "Corrective",
+        "Severity": 2,
+        "Priority": "P3",
+        "DueBy": "2026-12-24",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "The tag matches nothing and no serial is given: the asset is the one NX-630 at Poste Val-d'Or. Fan incidents on NX-630: one 364 days old (contactor), one filed under the general code in French, still open, and one 366 days old, outside the window: with this case, 3 on 3 transformers, a fleet pattern. The proven fix is the contactor, the newest resolved. Campaign: T-SHE-630-T6 (its fan motor was replaced, not the contactor) and T-DRU-630-T9 (its contactor was replaced 380 days ago, in French); T-RIM-630-T3 had the contactor within the window, T-DRU-630-T4 has an open fan work order titled in French, the spare is left out. The open work order on this transformer is for an oil leak, and the fan one is closed: not a duplicate. Severity 2 without N-1: P3.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_11",
+  "agent_identity": "fm_11",
+  "description": "La génératrice de secours GEN-30-02 ne démarre pas : le démarreur ne tourne pas du tout et le voyant de batterie est all",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1111",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "GEN-30-02",
+        "Message": "La génératrice de secours GEN-30-02 ne démarre pas : le démarreur ne tourne pas du tout et le voyant de batterie est allumé.",
+        "ReportedBy": "Opérateur de la station de pompage"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-30-02",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-START-ELEC",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "A",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-BATT-START",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 4,
+        "Priority": "P1",
+        "DueBy": "2026-11-24",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Ticket in French.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

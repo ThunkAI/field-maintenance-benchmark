@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_68",
+  "agent_identity": "fm_68",
+  "description": "Vibration alert on GEN-40-05: engine block 7.9 mm/s RMS (zone B).",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1168",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-25",
+        "AssetId": "GEN-40-05",
+        "Message": "Vibration alert on GEN-40-05: engine block 7.9 mm/s RMS (zone B).",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-40-05",
+        "asset_class": "GEN",
+        "kind": "Condition alert",
+        "FaultCode": "GEN-VIB-HIGH",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "B",
+        "VibrationTrending": true,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-MOUNT-ALIGN",
+        "CampaignUnits": [],
+        "ActionType": "Preventive",
+        "Severity": 2,
+        "Priority": "P2",
+        "DueBy": "2026-12-02",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "The readings come out of date order. The two newest (28 September and 21 November) reach 11 mm/s in about 55 days: trending, severity 2. The vibration work order is closed and the open one is for an oil leak: not a duplicate. Criticality 4 without N-1: P2.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

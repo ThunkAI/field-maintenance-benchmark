@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_52",
+  "agent_identity": "fm_52",
+  "description": "Vibration report on GEN-25-46: 7.4 mm/s RMS, zone B.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1152",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "GEN-25-46",
+        "Message": "Vibration report on GEN-25-46: 7.4 mm/s RMS, zone B.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-25-46",
+        "asset_class": "GEN",
+        "kind": "Condition alert",
+        "FaultCode": "GEN-VIB-HIGH",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "B",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-MOUNT-ALIGN",
+        "CampaignUnits": [],
+        "ActionType": "No action",
+        "Severity": 0,
+        "Priority": "",
+        "DueBy": "",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Zone B and rising slowly: the trend reaches zone C in well over 60 days, so no action.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

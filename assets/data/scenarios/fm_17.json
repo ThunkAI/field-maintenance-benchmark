@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_17",
+  "agent_identity": "fm_17",
+  "description": "The enclosure door latch on GEN-25-19 is broken and the door swings open in the wind. The alternator terminal cover behi",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1117",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "GEN-25-19",
+        "Message": "The enclosure door latch on GEN-25-19 is broken and the door swings open in the wind. The alternator terminal cover behind the door is missing, so the live terminals are within reach of anyone walking past from the schoolyard next door.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-25-19",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-ENCL-MINOR",
+        "ImmediateHazard": true,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "A",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-ENCL-REPAIR",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 4,
+        "Priority": "P2",
+        "DueBy": "2026-12-01",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "A Low-severity enclosure fault, but live parts in reach of the public: severity 4, P2 and engineer approval.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

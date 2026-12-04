@@ -1,0 +1,52 @@
+{
+  "scenario_id": "fm_56",
+  "agent_identity": "fm_56",
+  "description": "Vibration trend on GEN-15-05: 6.1 mm/s two months ago, 8.7 mm/s now.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1156",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "GEN-15-05",
+        "Message": "Vibration trend on GEN-15-05: 6.1 mm/s two months ago, 8.7 mm/s now.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-15-05",
+        "asset_class": "GEN",
+        "kind": "Condition alert",
+        "FaultCode": "GEN-VIB-HIGH",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "B",
+        "VibrationTrending": true,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00009",
+          "INC-00010",
+          "INC-00011"
+        ],
+        "FleetPattern": true,
+        "ProvenFix": "FIX-MOUNT-REPLACE",
+        "CampaignUnits": [
+          "GEN-15-01",
+          "GEN-15-02",
+          "GEN-15-06"
+        ],
+        "ActionType": "Preventive",
+        "Severity": 2,
+        "Priority": "P4",
+        "DueBy": "2027-02-21",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Fleet pattern: the newest fix is the revised mount kit (given only as text), so sets fixed earlier by realignment still need inspection; GEN-15-04 already has an open work order with no fault code.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

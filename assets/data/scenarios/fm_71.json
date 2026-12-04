@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_71",
+  "agent_identity": "fm_71",
+  "description": "GEN-40-06 won't start: it cranks normally on the starter but never fires, and it smoked black at the last test run. The ",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1171",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "GEN-40-06",
+        "Message": "GEN-40-06 won't start: it cranks normally on the starter but never fires, and it smoked black at the last test run. The enclosure door latch is broken and the alternator terminal box cover is missing, so the live output terminals are exposed beside the public car park.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-40-06",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-FUEL-INJ",
+        "ImmediateHazard": true,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "A",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-INJ-SERVICE",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 4,
+        "Priority": "P3",
+        "DueBy": "2026-12-23",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "\"Won't start\" but it cranks: a fuel problem (High), not the starting system, so the open starting-system work order is not a duplicate, nor is the latch one. Live terminals within reach of the public: an immediate hazard, severity 4; criticality 2: P3.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

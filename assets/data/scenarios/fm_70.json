@@ -1,0 +1,49 @@
+{
+  "scenario_id": "fm_70",
+  "agent_identity": "fm_70",
+  "description": "Breaker at Poste Sherbrooke-Est, SB-72, nameplate serial SB72-48218 (asset tag unreadable, written as CB-SHE-72-03). The",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1170",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-27",
+        "AssetId": "CB-SHE-72-03",
+        "Message": "Breaker at Poste Sherbrooke-Est, SB-72, nameplate serial SB72-48218 (asset tag unreadable, written as CB-SHE-72-03). The control cabinet heater is dead and there is condensation on the relays. Also, during switching yesterday it was slow to close and needed a second command.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-SHE-72-3",
+        "asset_class": "CB",
+        "kind": "Service ticket",
+        "FaultCode": "CB-MECH-FAIL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Normal",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00024",
+          "INC-00025"
+        ],
+        "FleetPattern": true,
+        "ProvenFix": "FIX-CB-MECH-SERVICE",
+        "CampaignUnits": [
+          "CB-SHE-72-4"
+        ],
+        "ActionType": "Corrective",
+        "Severity": 4,
+        "Priority": "P2",
+        "DueBy": "2026-12-04",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "The asset id matches nothing and the serial has one character wrong. Two problems: the heater (Low) is reported first, the slow close (Critical) second, so the fault is the mechanism; the open work order is for the heater and the mechanism one is closed: not a duplicate. Two earlier mechanism failures, both on CB-VDO-72-1, plus this case on another breaker make a fleet pattern (3 on 2 assets). Campaign: CB-SHE-72-4 only; CB-VDO-72-1 was serviced after each failure and CB-DRU-72-2 in March (a work note); the spare is left out.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_60",
+  "agent_identity": "fm_60",
+  "description": "DGA trend alert on T-BRL-120-T3: methane and ethylene rising.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1160",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-27",
+        "AssetId": "T-BRL-120-T3",
+        "Message": "DGA trend alert on T-BRL-120-T3: methane and ethylene rising.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-BRL-120-T3",
+        "asset_class": "TX",
+        "kind": "Condition alert",
+        "FaultCode": "TX-DGA-ABNORMAL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 2",
+        "DGAFaultType": "T2",
+        "ThermalClass": "Serious",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-TX-OIL-INVEST",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P3",
+        "DueBy": "2026-12-27",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "The alert is about gas, but the latest infrared survey found a serious hot connection: the highest finding sets the action.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

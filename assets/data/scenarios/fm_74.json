@@ -1,0 +1,40 @@
+{
+  "scenario_id": "fm_74",
+  "agent_identity": "fm_74",
+  "description": "Quarterly preventive maintenance review of CB-VDO-90-1 against its PM plan.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1174",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-26",
+        "AssetId": "CB-VDO-90-1",
+        "Message": "Quarterly preventive maintenance review of CB-VDO-90-1 against its PM plan.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-VDO-90-1",
+        "asset_class": "CB",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [
+          "PM-CB-SF6"
+        ],
+        "BundledItems": [
+          "PM-CB-IR",
+          "PM-CB-SF6",
+          "PM-CB-TIMING"
+        ],
+        "ActionType": "Preventive",
+        "CampaignUnits": [],
+        "Severity": 1,
+        "Priority": "P4",
+        "DueBy": "2027-02-24",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Due: the SF6 density and moisture check only (12 months end on the case date; the March top-up was not the check). Due soon: the timing test (36 months end the day after the case date; the October test was abandoned) and the infrared survey (24 days, French). The mechanism lubrication is not due: the coded record is six years old, but a French note shows it done in 2024. Not safety-critical, criticality 3 with N-1: P4, no approval.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

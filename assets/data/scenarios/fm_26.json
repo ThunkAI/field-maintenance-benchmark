@@ -1,0 +1,34 @@
+{
+  "scenario_id": "fm_26",
+  "agent_identity": "fm_26",
+  "description": "Quarterly preventive maintenance review of T-TRV-120-T1 against its PM plan.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1126",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "T-TRV-120-T1",
+        "Message": "Quarterly preventive maintenance review of T-TRV-120-T1 against its PM plan.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-TRV-120-T1",
+        "asset_class": "TX",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [],
+        "BundledItems": [],
+        "ActionType": "No action",
+        "CampaignUnits": [],
+        "Severity": 0,
+        "Priority": "",
+        "DueBy": "",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "A task due soon, but nothing due: no visit.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

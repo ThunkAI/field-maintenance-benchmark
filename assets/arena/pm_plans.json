@@ -1,0 +1,576 @@
+[
+  {
+    "model": "NG-30",
+    "task_code": "PM-GEN-OIL",
+    "description": "Engine oil and filter change",
+    "interval_run_hours": 250,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-30",
+    "task_code": "PM-GEN-FUEL",
+    "description": "Fuel filters and water separator",
+    "interval_run_hours": 500,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-30",
+    "task_code": "PM-GEN-BATT",
+    "description": "Starting battery load test",
+    "interval_months": 6,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-30",
+    "task_code": "PM-GEN-LOADBANK",
+    "description": "Load bank test at 75% of rated load",
+    "interval_months": 12,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-30",
+    "task_code": "PM-GEN-COOL",
+    "description": "Coolant test and hose inspection",
+    "interval_run_hours": 1000,
+    "interval_months": 24,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-30",
+    "task_code": "PM-GEN-VALVE",
+    "description": "Valve clearance adjustment",
+    "interval_run_hours": 1500,
+    "interval_months": 36,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-60B",
+    "task_code": "PM-GEN-OIL",
+    "description": "Engine oil and filter change",
+    "interval_run_hours": 250,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-60B",
+    "task_code": "PM-GEN-FUEL",
+    "description": "Fuel filters and water separator",
+    "interval_run_hours": 500,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-60B",
+    "task_code": "PM-GEN-BATT",
+    "description": "Starting battery load test",
+    "interval_months": 6,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-60B",
+    "task_code": "PM-GEN-LOADBANK",
+    "description": "Load bank test at 75% of rated load",
+    "interval_months": 12,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-60B",
+    "task_code": "PM-GEN-COOL",
+    "description": "Coolant test and hose inspection",
+    "interval_run_hours": 1000,
+    "interval_months": 24,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-60B",
+    "task_code": "PM-GEN-VALVE",
+    "description": "Valve clearance adjustment",
+    "interval_run_hours": 1500,
+    "interval_months": 36,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-100",
+    "task_code": "PM-GEN-OIL",
+    "description": "Engine oil and filter change",
+    "interval_run_hours": 250,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-100",
+    "task_code": "PM-GEN-FUEL",
+    "description": "Fuel filters and water separator",
+    "interval_run_hours": 500,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-100",
+    "task_code": "PM-GEN-BATT",
+    "description": "Starting battery load test",
+    "interval_months": 6,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-100",
+    "task_code": "PM-GEN-LOADBANK",
+    "description": "Load bank test at 75% of rated load",
+    "interval_months": 12,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-100",
+    "task_code": "PM-GEN-COOL",
+    "description": "Coolant test and hose inspection",
+    "interval_run_hours": 1000,
+    "interval_months": 24,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-100",
+    "task_code": "PM-GEN-VALVE",
+    "description": "Valve clearance adjustment",
+    "interval_run_hours": 1500,
+    "interval_months": 36,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-150",
+    "task_code": "PM-GEN-OIL",
+    "description": "Engine oil and filter change",
+    "interval_run_hours": 250,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-150",
+    "task_code": "PM-GEN-FUEL",
+    "description": "Fuel filters and water separator",
+    "interval_run_hours": 500,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-150",
+    "task_code": "PM-GEN-BATT",
+    "description": "Starting battery load test",
+    "interval_months": 6,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-150",
+    "task_code": "PM-GEN-LOADBANK",
+    "description": "Load bank test at 75% of rated load",
+    "interval_months": 12,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-150",
+    "task_code": "PM-GEN-COOL",
+    "description": "Coolant test and hose inspection",
+    "interval_run_hours": 1000,
+    "interval_months": 24,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-150",
+    "task_code": "PM-GEN-VALVE",
+    "description": "Valve clearance adjustment",
+    "interval_run_hours": 1500,
+    "interval_months": 36,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-250",
+    "task_code": "PM-GEN-OIL",
+    "description": "Engine oil and filter change",
+    "interval_run_hours": 250,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-250",
+    "task_code": "PM-GEN-FUEL",
+    "description": "Fuel filters and water separator",
+    "interval_run_hours": 500,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-250",
+    "task_code": "PM-GEN-BATT",
+    "description": "Starting battery load test",
+    "interval_months": 6,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-250",
+    "task_code": "PM-GEN-LOADBANK",
+    "description": "Load bank test at 75% of rated load",
+    "interval_months": 12,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-250",
+    "task_code": "PM-GEN-COOL",
+    "description": "Coolant test and hose inspection",
+    "interval_run_hours": 1000,
+    "interval_months": 24,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-250",
+    "task_code": "PM-GEN-VALVE",
+    "description": "Valve clearance adjustment",
+    "interval_run_hours": 1500,
+    "interval_months": 36,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-120",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-120",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-120",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "interval_months": 24,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NX-120",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "interval_months": 48,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-120",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "interval_months": 60,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-315",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-315",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-315",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "interval_months": 24,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NX-315",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "interval_months": 48,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-315",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "interval_months": 60,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-145",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-145",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-145",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "interval_months": 36,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "SB-145",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "interval_months": 72,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-25",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-25",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-25",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "interval_months": 36,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "SB-25",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "interval_months": 72,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-400",
+    "task_code": "PM-GEN-OIL",
+    "description": "Engine oil and filter change",
+    "interval_run_hours": 250,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-400",
+    "task_code": "PM-GEN-FUEL",
+    "description": "Fuel filters and water separator",
+    "interval_run_hours": 500,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-400",
+    "task_code": "PM-GEN-BATT",
+    "description": "Starting battery load test",
+    "interval_months": 6,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-400",
+    "task_code": "PM-GEN-LOADBANK",
+    "description": "Load bank test at 75% of rated load",
+    "interval_months": 12,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-400",
+    "task_code": "PM-GEN-COOL",
+    "description": "Coolant test and hose inspection",
+    "interval_run_hours": 1000,
+    "interval_months": 24,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-400",
+    "task_code": "PM-GEN-VALVE",
+    "description": "Valve clearance adjustment",
+    "interval_run_hours": 1500,
+    "interval_months": 36,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-500",
+    "task_code": "PM-GEN-OIL",
+    "description": "Engine oil and filter change",
+    "interval_run_hours": 250,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-500",
+    "task_code": "PM-GEN-FUEL",
+    "description": "Fuel filters and water separator",
+    "interval_run_hours": 500,
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-500",
+    "task_code": "PM-GEN-BATT",
+    "description": "Starting battery load test",
+    "interval_months": 6,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-500",
+    "task_code": "PM-GEN-LOADBANK",
+    "description": "Load bank test at 75% of rated load",
+    "interval_months": 12,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NG-500",
+    "task_code": "PM-GEN-COOL",
+    "description": "Coolant test and hose inspection",
+    "interval_run_hours": 1000,
+    "interval_months": 24,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NG-500",
+    "task_code": "PM-GEN-VALVE",
+    "description": "Valve clearance adjustment",
+    "interval_run_hours": 1500,
+    "interval_months": 36,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-500",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-500",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-500",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "interval_months": 24,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NX-500",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "interval_months": 48,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-500",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "interval_months": 60,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-72",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-72",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-72",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "interval_months": 36,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "SB-72",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "interval_months": 72,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-630",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-630",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-630",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "interval_months": 24,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "NX-630",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "interval_months": 48,
+    "safety_critical": "No"
+  },
+  {
+    "model": "NX-630",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "interval_months": 60,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-90",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-90",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "interval_months": 12,
+    "safety_critical": "No"
+  },
+  {
+    "model": "SB-90",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "interval_months": 36,
+    "safety_critical": "Yes"
+  },
+  {
+    "model": "SB-90",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "interval_months": 72,
+    "safety_critical": "No"
+  }
+]

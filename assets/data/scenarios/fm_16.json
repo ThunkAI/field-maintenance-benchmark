@@ -1,0 +1,46 @@
+{
+  "scenario_id": "fm_16",
+  "agent_identity": "fm_16",
+  "description": "GEN-30-08 won't start easily: it cranks fine on the starter but takes ages to fire, then runs rough with white smoke unt",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1116",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "GEN-30-08",
+        "Message": "GEN-30-08 won't start easily: it cranks fine on the starter but takes ages to fire, then runs rough with white smoke until warm.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-30-08",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-FUEL-INJ",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "A",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00016"
+        ],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-INJ-NOZZLE",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P3",
+        "DueBy": "2026-12-23",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "The proven fix is the newest resolved incident's fix on the model, not this set's own older fix; two incidents in 365 days plus this one would be needed for a pattern.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,6279 @@
+[
+  {
+    "record_id": "MR-00001",
+    "asset_id": "GEN-60-01",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00002",
+    "asset_id": "GEN-60-01",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00003",
+    "asset_id": "GEN-60-01",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00004",
+    "asset_id": "GEN-60-01",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00005",
+    "asset_id": "GEN-60-01",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00006",
+    "asset_id": "GEN-60-01",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00007",
+    "asset_id": "GEN-60-02",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00008",
+    "asset_id": "GEN-60-02",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00009",
+    "asset_id": "GEN-60-02",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00010",
+    "asset_id": "GEN-60-02",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00011",
+    "asset_id": "GEN-60-02",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00012",
+    "asset_id": "GEN-60-02",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00013",
+    "asset_id": "GEN-60-03",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00014",
+    "asset_id": "GEN-60-03",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00015",
+    "asset_id": "GEN-60-03",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00016",
+    "asset_id": "GEN-60-03",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00017",
+    "asset_id": "GEN-60-03",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00018",
+    "asset_id": "GEN-60-03",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00019",
+    "asset_id": "GEN-60-04",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00020",
+    "asset_id": "GEN-60-04",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00021",
+    "asset_id": "GEN-60-04",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00022",
+    "asset_id": "GEN-60-04",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00023",
+    "asset_id": "GEN-60-04",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00024",
+    "asset_id": "GEN-60-04",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00025",
+    "asset_id": "GEN-60-05",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00026",
+    "asset_id": "GEN-60-05",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00027",
+    "asset_id": "GEN-60-05",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00028",
+    "asset_id": "GEN-60-05",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00029",
+    "asset_id": "GEN-60-05",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00030",
+    "asset_id": "GEN-60-05",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00031",
+    "asset_id": "GEN-60-06",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 380,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00032",
+    "asset_id": "GEN-60-06",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 380,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00033",
+    "asset_id": "GEN-60-06",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 380,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00034",
+    "asset_id": "GEN-60-06",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 380,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00035",
+    "asset_id": "GEN-60-06",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 380,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00036",
+    "asset_id": "GEN-60-06",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 380,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00037",
+    "asset_id": "GEN-60-01",
+    "date": "2026-04-03",
+    "record_type": "Repair",
+    "fix_code": "FIX-INJ-PLUNGER",
+    "run_hours_at": 1994,
+    "description": "Repair for INC-00001: Replace the injection pump plunger and barrel; drain water from the fuel and fit a water-block filter",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00038",
+    "asset_id": "GEN-60-03",
+    "date": "2026-07-02",
+    "record_type": "Work note",
+    "run_hours_at": 2035,
+    "description": "Injectors removed, pop-tested and cleaned; fuel filters renewed.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00039",
+    "asset_id": "GEN-60-02",
+    "date": "2026-09-20",
+    "record_type": "Work note",
+    "run_hours_at": 2071,
+    "description": "Pulled the injection pump, fitted a new plunger and barrel, drained the water from the tank and fitted a water-block filter.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00040",
+    "asset_id": "GEN-60-05",
+    "date": "2026-08-21",
+    "record_type": "Work note",
+    "run_hours_at": 2058,
+    "description": "Changed the coolant (water) pump, bearing was rough.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00041",
+    "asset_id": "GEN-10-01",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2780,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00042",
+    "asset_id": "GEN-10-01",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2780,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00043",
+    "asset_id": "GEN-10-01",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00044",
+    "asset_id": "GEN-10-01",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2780,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00045",
+    "asset_id": "GEN-10-01",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2780,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00046",
+    "asset_id": "GEN-10-01",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00047",
+    "asset_id": "GEN-10-02",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2780,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00048",
+    "asset_id": "GEN-10-02",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2780,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00049",
+    "asset_id": "GEN-10-02",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00050",
+    "asset_id": "GEN-10-02",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2780,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00051",
+    "asset_id": "GEN-10-02",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2780,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00052",
+    "asset_id": "GEN-10-02",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00053",
+    "asset_id": "GEN-10-03",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2780,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00054",
+    "asset_id": "GEN-10-03",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2780,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00055",
+    "asset_id": "GEN-10-03",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00056",
+    "asset_id": "GEN-10-03",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2780,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00057",
+    "asset_id": "GEN-10-03",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2780,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00058",
+    "asset_id": "GEN-10-03",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00059",
+    "asset_id": "GEN-10-04",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2780,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00060",
+    "asset_id": "GEN-10-04",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2780,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00061",
+    "asset_id": "GEN-10-04",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00062",
+    "asset_id": "GEN-10-04",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2780,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00063",
+    "asset_id": "GEN-10-04",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2780,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00064",
+    "asset_id": "GEN-10-04",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00065",
+    "asset_id": "GEN-10-05",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2780,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00066",
+    "asset_id": "GEN-10-05",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2780,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00067",
+    "asset_id": "GEN-10-05",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00068",
+    "asset_id": "GEN-10-05",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2780,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00069",
+    "asset_id": "GEN-10-05",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2780,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00070",
+    "asset_id": "GEN-10-05",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 2780,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00071",
+    "asset_id": "GEN-10-06",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 9080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00072",
+    "asset_id": "GEN-10-06",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 9080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00073",
+    "asset_id": "GEN-10-06",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 9080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00074",
+    "asset_id": "GEN-10-06",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 9080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00075",
+    "asset_id": "GEN-10-06",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 9080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00076",
+    "asset_id": "GEN-10-06",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 9080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00077",
+    "asset_id": "GEN-10-01",
+    "date": "2025-11-30",
+    "record_type": "Repair",
+    "fix_code": "FIX-COOL-PUMP",
+    "run_hours_at": 2638,
+    "description": "Repair for INC-00005: Replace the coolant pump",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00078",
+    "asset_id": "GEN-10-02",
+    "date": "2026-05-15",
+    "record_type": "Work note",
+    "run_hours_at": 2712,
+    "description": "Radiator core blown out and cleaned, fan belt and thermostat checked, coolant topped up.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00079",
+    "asset_id": "GEN-10-01",
+    "date": "2025-11-30",
+    "record_type": "Repair",
+    "fix_code": "FIX-AVR-REPLACE",
+    "run_hours_at": 2638,
+    "description": "Repair for INC-00007: Replace the automatic voltage regulator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00080",
+    "asset_id": "GEN-10-03",
+    "date": "2026-11-02",
+    "record_type": "Work note",
+    "run_hours_at": 2789,
+    "description": "Swapped the voltage regulator board for a new one; output steady at 460 V.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00081",
+    "asset_id": "GEN-10-04",
+    "date": "2026-08-19",
+    "record_type": "Work note",
+    "run_hours_at": 2756,
+    "description": "Swapped the voltage regulator board for a new one; output steady at 460 V.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00082",
+    "asset_id": "GEN-10-02",
+    "date": "2026-09-08",
+    "record_type": "Work note",
+    "run_hours_at": 2765,
+    "description": "Checked the AVR and adjusted its droop and voltage settings; no parts changed.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00083",
+    "asset_id": "GEN-15-01",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 4080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00084",
+    "asset_id": "GEN-15-01",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 4080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00085",
+    "asset_id": "GEN-15-01",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00086",
+    "asset_id": "GEN-15-01",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 4080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00087",
+    "asset_id": "GEN-15-01",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 4080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00088",
+    "asset_id": "GEN-15-01",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00089",
+    "asset_id": "GEN-15-02",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 4080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00090",
+    "asset_id": "GEN-15-02",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 4080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00091",
+    "asset_id": "GEN-15-02",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00092",
+    "asset_id": "GEN-15-02",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 4080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00093",
+    "asset_id": "GEN-15-02",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 4080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00094",
+    "asset_id": "GEN-15-02",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00095",
+    "asset_id": "GEN-15-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 4080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00096",
+    "asset_id": "GEN-15-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 4080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00097",
+    "asset_id": "GEN-15-03",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00098",
+    "asset_id": "GEN-15-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 4080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00099",
+    "asset_id": "GEN-15-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 4080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00100",
+    "asset_id": "GEN-15-03",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00101",
+    "asset_id": "GEN-15-04",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 4080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00102",
+    "asset_id": "GEN-15-04",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 4080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00103",
+    "asset_id": "GEN-15-04",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00104",
+    "asset_id": "GEN-15-04",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 4080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00105",
+    "asset_id": "GEN-15-04",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 4080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00106",
+    "asset_id": "GEN-15-04",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00107",
+    "asset_id": "GEN-15-05",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 4080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00108",
+    "asset_id": "GEN-15-05",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 4080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00109",
+    "asset_id": "GEN-15-05",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00110",
+    "asset_id": "GEN-15-05",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 4080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00111",
+    "asset_id": "GEN-15-05",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 4080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00112",
+    "asset_id": "GEN-15-05",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00113",
+    "asset_id": "GEN-15-06",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 4080,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00114",
+    "asset_id": "GEN-15-06",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 4080,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00115",
+    "asset_id": "GEN-15-06",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00116",
+    "asset_id": "GEN-15-06",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 4080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00117",
+    "asset_id": "GEN-15-06",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 4080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00118",
+    "asset_id": "GEN-15-06",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 4080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00119",
+    "asset_id": "GEN-15-01",
+    "date": "2026-02-01",
+    "record_type": "Repair",
+    "fix_code": "FIX-MOUNT-ALIGN",
+    "run_hours_at": 3968,
+    "description": "Repair for INC-00009: Check and realign the engine-alternator coupling and the anti-vibration mounts",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00120",
+    "asset_id": "GEN-15-02",
+    "date": "2026-07-01",
+    "record_type": "Work note",
+    "run_hours_at": 4035,
+    "description": "Realigned the engine to alternator coupling and re-shimmed the mounts.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00121",
+    "asset_id": "GEN-15-03",
+    "date": "2026-09-29",
+    "record_type": "Repair",
+    "fix_code": "FIX-MOUNT-REPLACE",
+    "run_hours_at": 4076,
+    "description": "Repair for INC-00011: Replace the anti-vibration mounts with the revised mount kit",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00122",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00123",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-08-09",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00124",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Essai de temps de manœuvre et de course : dans les tolérances.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00125",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00126",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00127",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-08-09",
+    "record_type": "Work note",
+    "description": "Infrared scan of the breaker terminals, all phases even.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00128",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00129",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00130",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Contrôle de la densité SF6 et de l'humidité du gaz : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00131",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-08-09",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00132",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00133",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Lubricated the operating mechanism per the manual.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00134",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00135",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-08-09",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00136",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Essai de temps de manœuvre et de course : dans les tolérances.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00137",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00138",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00139",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-08-09",
+    "record_type": "Work note",
+    "description": "Infrared scan of the breaker terminals, all phases even.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00140",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00141",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00142",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Contrôle de la densité SF6 et de l'humidité du gaz : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00143",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-08-09",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00144",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00145",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Lubricated the operating mechanism per the manual.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00146",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-05-16",
+    "record_type": "Repair",
+    "fix_code": "FIX-SF6-SEAL-KIT",
+    "description": "Repair for INC-00012: Replace the pole column seal kit, then refill with SF6",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00147",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-09-03",
+    "record_type": "Work note",
+    "description": "Fitted a new pole column seal set and refilled the breaker with SF6 to 0.60 MPa.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00148",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-09-28",
+    "record_type": "Work note",
+    "description": "Topped up SF6 to 0.60 MPa after a low reading; no leak found with the sniffer.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00149",
+    "asset_id": "GEN-25-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00150",
+    "asset_id": "GEN-25-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00151",
+    "asset_id": "GEN-25-03",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00152",
+    "asset_id": "GEN-25-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00153",
+    "asset_id": "GEN-25-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00154",
+    "asset_id": "GEN-25-03",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00155",
+    "asset_id": "GEN-25-07",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00156",
+    "asset_id": "GEN-25-07",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00157",
+    "asset_id": "GEN-25-07",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00158",
+    "asset_id": "GEN-25-07",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00159",
+    "asset_id": "GEN-25-07",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00160",
+    "asset_id": "GEN-25-07",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00161",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00162",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-08-07",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00163",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Essai de temps de manœuvre et de course : dans les tolérances.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00164",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00165",
+    "asset_id": "T-SJR-120-T2",
+    "date": "2026-10-17",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00166",
+    "asset_id": "T-SJR-120-T2",
+    "date": "2026-08-18",
+    "record_type": "Work note",
+    "description": "Thermography walk-round of the transformer done, no hot spots.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00167",
+    "asset_id": "T-SJR-120-T2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00168",
+    "asset_id": "T-SJR-120-T2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00169",
+    "asset_id": "T-SJR-120-T2",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Mesure du facteur de puissance des traversées : valeurs normales.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00170",
+    "asset_id": "T-BRL-315-T1",
+    "date": "2026-10-18",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00171",
+    "asset_id": "T-BRL-315-T1",
+    "date": "2026-08-19",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00172",
+    "asset_id": "T-BRL-315-T1",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Secondary injection test of the transformer protection relays, all trip correctly.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00173",
+    "asset_id": "T-BRL-315-T1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00174",
+    "asset_id": "T-BRL-315-T1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00175",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Contrôle de la densité SF6 et de l'humidité du gaz : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00176",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-08-05",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00177",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00178",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Lubricated the operating mechanism per the manual.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00179",
+    "asset_id": "GEN-25-11",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00180",
+    "asset_id": "GEN-25-11",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00181",
+    "asset_id": "GEN-25-11",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00182",
+    "asset_id": "GEN-25-11",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00183",
+    "asset_id": "GEN-25-11",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00184",
+    "asset_id": "GEN-25-11",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00185",
+    "asset_id": "T-SJR-315-T3",
+    "date": "2026-10-17",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00186",
+    "asset_id": "T-SJR-315-T3",
+    "date": "2026-08-18",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00187",
+    "asset_id": "T-SJR-315-T3",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Essai des relais de protection du transformateur par injection secondaire : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00188",
+    "asset_id": "T-SJR-315-T3",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00189",
+    "asset_id": "T-SJR-315-T3",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00190",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Checked SF6 density and measured gas moisture, both in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00191",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-08-09",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00192",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00193",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Lubrification du mécanisme de manœuvre effectuée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00194",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-07-30",
+    "record_type": "Work note",
+    "description": "New cabinet heater element and thermostat fitted.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00195",
+    "asset_id": "GEN-30-02",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00196",
+    "asset_id": "GEN-30-02",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00197",
+    "asset_id": "GEN-30-02",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Start batteries load-tested, both pass (12.4 V under load).",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00198",
+    "asset_id": "GEN-30-02",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00199",
+    "asset_id": "GEN-30-02",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00200",
+    "asset_id": "GEN-30-02",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Réglage du jeu aux soupapes effectué sur tous les cylindres.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00201",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00202",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-08-06",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00203",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Timing and travel test done, open and close times within spec.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00204",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00205",
+    "asset_id": "GEN-25-41",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00206",
+    "asset_id": "GEN-25-41",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Filtres à carburant remplacés, séparateur d'eau purgé.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00207",
+    "asset_id": "GEN-25-41",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 3180,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00208",
+    "asset_id": "GEN-25-41",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00209",
+    "asset_id": "GEN-25-41",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Coolant tested (freeze point and additives OK), hoses and clamps inspected.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00210",
+    "asset_id": "GEN-25-41",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 3180,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00211",
+    "asset_id": "T-CHM-120-T1",
+    "date": "2026-10-17",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00212",
+    "asset_id": "T-CHM-120-T1",
+    "date": "2026-08-18",
+    "record_type": "Work note",
+    "description": "Inspection thermographique du transformateur réalisée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00213",
+    "asset_id": "T-CHM-120-T1",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00214",
+    "asset_id": "T-CHM-120-T1",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00215",
+    "asset_id": "T-CHM-120-T1",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Power factor (tan delta) tests on all bushings, results in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00216",
+    "asset_id": "GEN-30-05",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00217",
+    "asset_id": "GEN-30-05",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00218",
+    "asset_id": "GEN-30-05",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00219",
+    "asset_id": "GEN-30-05",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00220",
+    "asset_id": "GEN-30-05",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00221",
+    "asset_id": "GEN-30-05",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00222",
+    "asset_id": "GEN-30-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00223",
+    "asset_id": "GEN-30-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00224",
+    "asset_id": "GEN-30-03",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00225",
+    "asset_id": "GEN-30-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00226",
+    "asset_id": "GEN-30-03",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00227",
+    "asset_id": "GEN-30-03",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00228",
+    "asset_id": "GEN-30-08",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00229",
+    "asset_id": "GEN-30-08",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00230",
+    "asset_id": "GEN-30-08",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00231",
+    "asset_id": "GEN-30-08",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00232",
+    "asset_id": "GEN-30-08",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00233",
+    "asset_id": "GEN-30-08",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00234",
+    "asset_id": "GEN-30-08",
+    "date": "2025-10-04",
+    "record_type": "Repair",
+    "fix_code": "FIX-INJ-SERVICE",
+    "run_hours_at": 3014,
+    "description": "Repair for INC-00015: Test and service the injectors; replace fuel filters",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00235",
+    "asset_id": "GEN-30-03",
+    "date": "2026-06-06",
+    "record_type": "Work note",
+    "run_hours_at": 3124,
+    "description": "Fitted new injector nozzles on all cylinders, spray pattern checked.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00236",
+    "asset_id": "GEN-25-19",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00237",
+    "asset_id": "GEN-25-19",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00238",
+    "asset_id": "GEN-25-19",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00239",
+    "asset_id": "GEN-25-19",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00240",
+    "asset_id": "GEN-25-19",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00241",
+    "asset_id": "GEN-25-19",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00242",
+    "asset_id": "GEN-25-22",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00243",
+    "asset_id": "GEN-25-22",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00244",
+    "asset_id": "GEN-25-22",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00245",
+    "asset_id": "GEN-25-22",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00246",
+    "asset_id": "GEN-25-22",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00247",
+    "asset_id": "GEN-25-22",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00248",
+    "asset_id": "GEN-25-22",
+    "date": "2026-05-04",
+    "record_type": "Repair",
+    "fix_code": "FIX-BATT-START",
+    "run_hours_at": 3108,
+    "description": "Repair for INC-00017: Test and replace the starting batteries; test the starter and start relay",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00249",
+    "asset_id": "GEN-25-22",
+    "date": "2026-10-16",
+    "record_type": "Work note",
+    "run_hours_at": 3182,
+    "description": "New start relay fitted and starter terminals cleaned; cranks first time.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00250",
+    "asset_id": "GEN-25-30",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 5180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00251",
+    "asset_id": "GEN-25-30",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 5180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00252",
+    "asset_id": "GEN-25-30",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 5180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00253",
+    "asset_id": "GEN-25-30",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 5180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00254",
+    "asset_id": "GEN-25-30",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 5180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00255",
+    "asset_id": "GEN-25-30",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 5180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00258",
+    "asset_id": "GEN-25-31",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 6080,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00259",
+    "asset_id": "GEN-25-31",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 6080,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00260",
+    "asset_id": "GEN-25-31",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 6080,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00261",
+    "asset_id": "GEN-25-31",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 6080,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00262",
+    "asset_id": "GEN-25-31",
+    "date": "2026-09-05",
+    "record_type": "Work note",
+    "run_hours_at": 5838,
+    "description": "Vidange d'huile moteur et remplacement du filtre à huile.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00263",
+    "asset_id": "GEN-25-31",
+    "date": "2026-06-27",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 5640,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00264",
+    "asset_id": "GEN-30-11",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 290,
+    "description": "Vidange d'huile moteur et remplacement du filtre à huile.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00265",
+    "asset_id": "GEN-30-11",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 290,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00268",
+    "asset_id": "GEN-30-11",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 290,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00269",
+    "asset_id": "GEN-30-11",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 290,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00270",
+    "asset_id": "GEN-30-11",
+    "date": "2025-11-22",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 145,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00271",
+    "asset_id": "GEN-30-11",
+    "date": "2026-06-15",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 237,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00272",
+    "asset_id": "GEN-30-11",
+    "date": "2026-10-06",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 288,
+    "description": "Load bank test stopped at 40% load: exhaust temperature high. To be redone.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00274",
+    "asset_id": "GEN-25-33",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 4380,
+    "description": "Replaced both fuel filters and drained the water separator bowl.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00275",
+    "asset_id": "GEN-25-33",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 4380,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00276",
+    "asset_id": "GEN-25-33",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 4380,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00277",
+    "asset_id": "GEN-25-33",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 4380,
+    "description": "Test du liquide de refroidissement et inspection des durites : OK.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00278",
+    "asset_id": "GEN-25-33",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 4380,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00279",
+    "asset_id": "GEN-25-33",
+    "date": "2025-11-16",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 4280,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00280",
+    "asset_id": "GEN-25-33",
+    "date": "2026-09-27",
+    "record_type": "Deferred defect",
+    "run_hours_at": 4375,
+    "description": "Exhaust support bracket cracked; deferred to next PM visit",
+    "status": "Open"
+  },
+  {
+    "record_id": "MR-00281",
+    "asset_id": "T-GAT-315-T1",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Drew the yearly oil sample from the main tank and sent it to the lab for gas analysis.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00284",
+    "asset_id": "T-GAT-315-T1",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Inspection du changeur de prises en charge, contacts dans les tolérances.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00285",
+    "asset_id": "T-GAT-315-T1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00286",
+    "asset_id": "T-GAT-315-T1",
+    "date": "2024-11-22",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00287",
+    "asset_id": "T-GAT-315-T1",
+    "date": "2025-12-17",
+    "record_type": "Work note",
+    "description": "Thermography walk-round of the transformer done, no hot spots.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00289",
+    "asset_id": "T-TRV-120-T1",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00290",
+    "asset_id": "T-TRV-120-T1",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Essai des relais de protection du transformateur par injection secondaire : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00291",
+    "asset_id": "T-TRV-120-T1",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00292",
+    "asset_id": "T-TRV-120-T1",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00293",
+    "asset_id": "T-TRV-120-T1",
+    "date": "2025-12-08",
+    "record_type": "Work note",
+    "description": "Drew the yearly oil sample from the main tank and sent it to the lab for gas analysis.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00295",
+    "asset_id": "GEN-25-35",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3880,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00296",
+    "asset_id": "GEN-25-35",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 3880,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00297",
+    "asset_id": "GEN-25-35",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3880,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00298",
+    "asset_id": "GEN-25-35",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3880,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00299",
+    "asset_id": "GEN-25-35",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 3880,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00300",
+    "asset_id": "GEN-25-35",
+    "date": "2026-08-26",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3650,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00302",
+    "asset_id": "GEN-25-36",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3930,
+    "description": "Filtres à carburant remplacés, séparateur d'eau purgé.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00303",
+    "asset_id": "GEN-25-36",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 3930,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00304",
+    "asset_id": "GEN-25-36",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3930,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00305",
+    "asset_id": "GEN-25-36",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3930,
+    "description": "Coolant tested (freeze point and additives OK), hoses and clamps inspected.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00306",
+    "asset_id": "GEN-25-36",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 3930,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00307",
+    "asset_id": "GEN-25-36",
+    "date": "2026-08-27",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3701,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00308",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Contrôle de la densité SF6 et de l'humidité du gaz : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00309",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00311",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Lubricated the operating mechanism per the manual.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00312",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2023-11-21",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00314",
+    "asset_id": "T-MRB-120-T2",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Inspection thermographique du transformateur réalisée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00315",
+    "asset_id": "T-MRB-120-T2",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00316",
+    "asset_id": "T-MRB-120-T2",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00317",
+    "asset_id": "T-MRB-120-T2",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Power factor (tan delta) tests on all bushings, results in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00318",
+    "asset_id": "T-MRB-120-T2",
+    "date": "2025-11-27",
+    "record_type": "Work note",
+    "description": "Prélèvement annuel d'huile envoyé au laboratoire pour analyse des gaz dissous.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00320",
+    "asset_id": "T-MRB-120-T3",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Inspection thermographique du transformateur réalisée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00321",
+    "asset_id": "T-MRB-120-T3",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00322",
+    "asset_id": "T-MRB-120-T3",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00323",
+    "asset_id": "T-MRB-120-T3",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Power factor (tan delta) tests on all bushings, results in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00324",
+    "asset_id": "T-MRB-120-T3",
+    "date": "2025-11-24",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00326",
+    "asset_id": "GEN-25-38",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 7780,
+    "description": "Filtres à carburant remplacés, séparateur d'eau purgé.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00327",
+    "asset_id": "GEN-25-38",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 7780,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00328",
+    "asset_id": "GEN-25-38",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 7780,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00331",
+    "asset_id": "GEN-25-38",
+    "date": "2026-09-25",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 7525,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00332",
+    "asset_id": "GEN-25-38",
+    "date": "2023-11-04",
+    "record_type": "Work note",
+    "run_hours_at": 6900,
+    "description": "Réglage du jeu aux soupapes effectué sur tous les cylindres.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00333",
+    "asset_id": "GEN-25-38",
+    "date": "2024-12-19",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 7200,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00336",
+    "asset_id": "CB-LVL-145-5",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00338",
+    "asset_id": "CB-LVL-145-5",
+    "date": "2025-10-26",
+    "record_type": "Work note",
+    "description": "Contrôle de la densité SF6 et de l'humidité du gaz : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00339",
+    "asset_id": "CB-LVL-145-5",
+    "date": "2025-10-26",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00340",
+    "asset_id": "CB-LVL-145-5",
+    "date": "2020-12-07",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00341",
+    "asset_id": "CB-LVL-145-5",
+    "date": "2026-10-16",
+    "record_type": "Deferred defect",
+    "description": "Operation counter display faded; deferred to next PM visit",
+    "status": "Open"
+  },
+  {
+    "record_id": "MR-00342",
+    "asset_id": "GEN-25-39",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 6380,
+    "description": "Changed engine oil and filter, 15W-40, topped to full mark.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00345",
+    "asset_id": "GEN-25-39",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 6380,
+    "description": "Essai sur banc de charge à 75 % effectué au complet, rien à signaler.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00346",
+    "asset_id": "GEN-25-39",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 6380,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00347",
+    "asset_id": "GEN-25-39",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 6380,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00348",
+    "asset_id": "GEN-25-39",
+    "date": "2026-08-18",
+    "record_type": "Work note",
+    "run_hours_at": 5880,
+    "description": "Replaced both fuel filters and drained the water separator bowl.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00349",
+    "asset_id": "GEN-25-39",
+    "date": "2026-05-24",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 5841,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00350",
+    "asset_id": "T-CHM-315-T2",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00351",
+    "asset_id": "T-CHM-315-T2",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Inspection thermographique du transformateur réalisée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00352",
+    "asset_id": "T-CHM-315-T2",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00355",
+    "asset_id": "T-CHM-315-T2",
+    "date": "2021-11-08",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00356",
+    "asset_id": "T-CHM-315-T2",
+    "date": "2022-11-20",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00357",
+    "asset_id": "GEN-25-40",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2980,
+    "description": "Vidange d'huile moteur et remplacement du filtre à huile.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00358",
+    "asset_id": "GEN-25-40",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 2980,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00359",
+    "asset_id": "GEN-25-40",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 2980,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00360",
+    "asset_id": "GEN-25-40",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 2980,
+    "description": "Ran the set on the load bank at 75% for the full test, all readings normal.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00361",
+    "asset_id": "GEN-25-40",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 2980,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00362",
+    "asset_id": "GEN-25-40",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 2980,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00363",
+    "asset_id": "GEN-25-40",
+    "date": "2026-11-04",
+    "record_type": "Deferred defect",
+    "run_hours_at": 2990,
+    "description": "Fuel gauge sender reads low; deferred to next PM visit",
+    "status": "Open"
+  },
+  {
+    "record_id": "MR-00364",
+    "asset_id": "GEN-25-42",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 8780,
+    "description": "Vidange d'huile moteur et remplacement du filtre à huile.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00365",
+    "asset_id": "GEN-25-42",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 8780,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00366",
+    "asset_id": "GEN-25-42",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 8780,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00367",
+    "asset_id": "GEN-25-42",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 8780,
+    "description": "Ran the set on the load bank at 75% for the full test, all readings normal.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00368",
+    "asset_id": "GEN-25-42",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 8780,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00370",
+    "asset_id": "GEN-25-42",
+    "date": "2025-10-21",
+    "record_type": "Work note",
+    "run_hours_at": 7170,
+    "description": "Réglage du jeu aux soupapes effectué sur tous les cylindres.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00371",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00372",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00374",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00375",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2023-10-17",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00376",
+    "asset_id": "GEN-30-12",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "run_hours_at": 240,
+    "description": "Vidange d'huile moteur et remplacement du filtre à huile.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00377",
+    "asset_id": "GEN-30-12",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 240,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00378",
+    "asset_id": "GEN-30-12",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 240,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00379",
+    "asset_id": "GEN-30-12",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "run_hours_at": 240,
+    "description": "Ran the set on the load bank at 75% for the full test, all readings normal.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00381",
+    "asset_id": "GEN-30-12",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 240,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00382",
+    "asset_id": "GEN-30-12",
+    "date": "2024-11-19",
+    "record_type": "Work note",
+    "run_hours_at": 230,
+    "description": "Test du liquide de refroidissement et inspection des durites : OK.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00383",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00384",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00385",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Secondary injection test of the transformer protection relays, all trip correctly.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00386",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00387",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00388",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-08-25",
+    "record_type": "Deferred defect",
+    "description": "Conservator sight glass cloudy; replaced",
+    "status": "Closed"
+  },
+  {
+    "record_id": "MR-00389",
+    "asset_id": "T-BRL-315-T2",
+    "date": "2026-11-21",
+    "record_type": "Work note",
+    "description": "Prélèvement annuel d'huile envoyé au laboratoire pour analyse des gaz dissous.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00390",
+    "asset_id": "T-BRL-315-T2",
+    "date": "2026-08-15",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00391",
+    "asset_id": "T-BRL-315-T2",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00392",
+    "asset_id": "T-BRL-315-T2",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Opened and inspected the tap changer diverter, contacts within wear limits.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00393",
+    "asset_id": "T-BRL-315-T2",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00394",
+    "asset_id": "T-SJR-315-T4",
+    "date": "2026-11-21",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00395",
+    "asset_id": "T-SJR-315-T4",
+    "date": "2026-08-16",
+    "record_type": "Work note",
+    "description": "Inspection thermographique du transformateur réalisée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00396",
+    "asset_id": "T-SJR-315-T4",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00397",
+    "asset_id": "T-SJR-315-T4",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00398",
+    "asset_id": "T-SJR-315-T4",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Power factor (tan delta) tests on all bushings, results in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00399",
+    "asset_id": "T-CHM-315-T3",
+    "date": "2026-11-24",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00400",
+    "asset_id": "T-CHM-315-T3",
+    "date": "2026-08-17",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00401",
+    "asset_id": "T-CHM-315-T3",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Essai des relais de protection du transformateur par injection secondaire : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00402",
+    "asset_id": "T-CHM-315-T3",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00403",
+    "asset_id": "T-CHM-315-T3",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00404",
+    "asset_id": "T-LVL-315-T1",
+    "date": "2026-08-13",
+    "record_type": "Work note",
+    "description": "Drew the yearly oil sample from the main tank and sent it to the lab for gas analysis.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00405",
+    "asset_id": "T-LVL-315-T1",
+    "date": "2026-08-18",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00406",
+    "asset_id": "T-LVL-315-T1",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00407",
+    "asset_id": "T-LVL-315-T1",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Inspection du changeur de prises en charge, contacts dans les tolérances.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00408",
+    "asset_id": "T-LVL-315-T1",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00409",
+    "asset_id": "T-LVL-315-T1",
+    "date": "2026-11-02",
+    "record_type": "Work note",
+    "description": "Hydran H2 cell swapped out, the old one was drifting. Vendor to come back for the span calibration.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00410",
+    "asset_id": "CB-GAT-145-1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00411",
+    "asset_id": "CB-GAT-145-1",
+    "date": "2026-08-09",
+    "record_type": "Work note",
+    "description": "Infrared scan of the breaker terminals, all phases even.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00412",
+    "asset_id": "CB-GAT-145-1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00413",
+    "asset_id": "CB-GAT-145-1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00414",
+    "asset_id": "CB-SJR-145-1",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Contrôle de la densité SF6 et de l'humidité du gaz : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00415",
+    "asset_id": "CB-SJR-145-1",
+    "date": "2026-08-05",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00416",
+    "asset_id": "CB-SJR-145-1",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00417",
+    "asset_id": "CB-SJR-145-1",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "description": "Lubricated the operating mechanism per the manual.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00418",
+    "asset_id": "T-TRV-315-T1",
+    "date": "2026-10-25",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00419",
+    "asset_id": "T-TRV-315-T1",
+    "date": "2026-05-08",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00420",
+    "asset_id": "T-TRV-315-T1",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Essai des relais de protection du transformateur par injection secondaire : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00421",
+    "asset_id": "T-TRV-315-T1",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00422",
+    "asset_id": "T-TRV-315-T1",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00423",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Checked SF6 density and measured gas moisture, both in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00424",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-11-24",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00425",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00426",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Lubrification du mécanisme de manœuvre effectuée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00427",
+    "asset_id": "T-GAT-315-T2",
+    "date": "2026-10-27",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00428",
+    "asset_id": "T-GAT-315-T2",
+    "date": "2026-11-25",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00429",
+    "asset_id": "T-GAT-315-T2",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Secondary injection test of the transformer protection relays, all trip correctly.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00430",
+    "asset_id": "T-GAT-315-T2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00431",
+    "asset_id": "T-GAT-315-T2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00432",
+    "asset_id": "GEN-25-44",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Vidange d'huile moteur et remplacement du filtre à huile.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00433",
+    "asset_id": "GEN-25-44",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00434",
+    "asset_id": "GEN-25-44",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 3180,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00435",
+    "asset_id": "GEN-25-44",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Ran the set on the load bank at 75% for the full test, all readings normal.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00436",
+    "asset_id": "GEN-25-44",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00437",
+    "asset_id": "GEN-25-44",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 3180,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00438",
+    "asset_id": "GEN-25-45",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Vidange d'huile moteur et remplacement du filtre à huile.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00439",
+    "asset_id": "GEN-25-45",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00440",
+    "asset_id": "GEN-25-45",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 3180,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00441",
+    "asset_id": "GEN-25-45",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Ran the set on the load bank at 75% for the full test, all readings normal.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00442",
+    "asset_id": "GEN-25-45",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00443",
+    "asset_id": "GEN-25-45",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 3180,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00444",
+    "asset_id": "GEN-25-46",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Vidange d'huile moteur et remplacement du filtre à huile.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00445",
+    "asset_id": "GEN-25-46",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00446",
+    "asset_id": "GEN-25-46",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 3180,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00447",
+    "asset_id": "GEN-25-46",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Ran the set on the load bank at 75% for the full test, all readings normal.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00448",
+    "asset_id": "GEN-25-46",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00449",
+    "asset_id": "GEN-25-46",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 3180,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00450",
+    "asset_id": "T-SJR-120-T5",
+    "date": "2026-11-22",
+    "record_type": "Work note",
+    "description": "Prélèvement annuel d'huile envoyé au laboratoire pour analyse des gaz dissous.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00451",
+    "asset_id": "T-SJR-120-T5",
+    "date": "2026-08-17",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00452",
+    "asset_id": "T-SJR-120-T5",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00453",
+    "asset_id": "T-SJR-120-T5",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Opened and inspected the tap changer diverter, contacts within wear limits.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00454",
+    "asset_id": "T-SJR-120-T5",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00455",
+    "asset_id": "T-TRV-120-T2",
+    "date": "2025-09-14",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00456",
+    "asset_id": "T-TRV-120-T2",
+    "date": "2026-08-18",
+    "record_type": "Work note",
+    "description": "Inspection thermographique du transformateur réalisée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00457",
+    "asset_id": "T-TRV-120-T2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00458",
+    "asset_id": "T-TRV-120-T2",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00459",
+    "asset_id": "T-TRV-120-T2",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Power factor (tan delta) tests on all bushings, results in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00460",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00461",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-11-23",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00462",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Essai de temps de manœuvre et de course : dans les tolérances.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00463",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00464",
+    "asset_id": "T-LVL-120-T2",
+    "date": "2026-11-23",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00465",
+    "asset_id": "T-LVL-120-T2",
+    "date": "2026-08-17",
+    "record_type": "Work note",
+    "description": "Thermography walk-round of the transformer done, no hot spots.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00466",
+    "asset_id": "T-LVL-120-T2",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00467",
+    "asset_id": "T-LVL-120-T2",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00468",
+    "asset_id": "T-LVL-120-T2",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Mesure du facteur de puissance des traversées : valeurs normales.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00469",
+    "asset_id": "T-SFL-120-T1",
+    "date": "2026-07-19",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00470",
+    "asset_id": "T-SFL-120-T1",
+    "date": "2026-08-18",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00471",
+    "asset_id": "T-SFL-120-T1",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "description": "Secondary injection test of the transformer protection relays, all trip correctly.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00472",
+    "asset_id": "T-SFL-120-T1",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00473",
+    "asset_id": "T-SFL-120-T1",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00474",
+    "asset_id": "T-SFL-120-T1",
+    "date": "2026-10-17",
+    "record_type": "Work note",
+    "description": "Replaced the gas extraction membrane on the online DGA unit.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00475",
+    "asset_id": "T-SFL-120-T1",
+    "date": "2026-10-25",
+    "record_type": "Work note",
+    "description": "Online DGA unit checked against reference gas after the membrane change and re-spanned; reads true.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00476",
+    "asset_id": "T-BRL-120-T3",
+    "date": "2026-11-24",
+    "record_type": "Work note",
+    "description": "Prélèvement annuel d'huile envoyé au laboratoire pour analyse des gaz dissous.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00477",
+    "asset_id": "T-BRL-120-T3",
+    "date": "2026-11-07",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00478",
+    "asset_id": "T-BRL-120-T3",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00479",
+    "asset_id": "T-BRL-120-T3",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Opened and inspected the tap changer diverter, contacts within wear limits.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00480",
+    "asset_id": "T-BRL-120-T3",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00481",
+    "asset_id": "GEN-40-01",
+    "date": "2022-12-05",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 4100,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00482",
+    "asset_id": "GEN-40-01",
+    "date": "2023-11-23",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 4600,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00483",
+    "asset_id": "GEN-40-01",
+    "date": "2024-06-15",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 4850,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00484",
+    "asset_id": "GEN-40-01",
+    "date": "2024-12-01",
+    "record_type": "Work note",
+    "run_hours_at": 5100,
+    "description": "Liquide de refroidissement testé (point de congélation et additifs), durites et colliers inspectés.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00485",
+    "asset_id": "GEN-40-01",
+    "date": "2025-01-08",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 5123,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00486",
+    "asset_id": "GEN-40-01",
+    "date": "2025-03-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 5160,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00487",
+    "asset_id": "GEN-40-01",
+    "date": "2025-03-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 5160,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00488",
+    "asset_id": "GEN-40-01",
+    "date": "2025-06-12",
+    "record_type": "Work note",
+    "run_hours_at": 5262,
+    "description": "Valve cover gasket replaced, oil was weeping at the rear corner.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00489",
+    "asset_id": "GEN-40-01",
+    "date": "2025-11-05",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 5420,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00490",
+    "asset_id": "GEN-40-01",
+    "date": "2025-11-18",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 5432,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00491",
+    "asset_id": "GEN-40-01",
+    "date": "2026-01-10",
+    "record_type": "Work note",
+    "run_hours_at": 5481,
+    "description": "Full load bank run at 75% for the 2 h test, all readings normal.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00492",
+    "asset_id": "GEN-40-01",
+    "date": "2026-03-15",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 5540,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00493",
+    "asset_id": "GEN-40-01",
+    "date": "2026-03-15",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 5540,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00494",
+    "asset_id": "GEN-40-01",
+    "date": "2026-04-02",
+    "record_type": "Deferred defect",
+    "run_hours_at": 5563,
+    "description": "Day tank float switch sticking; replaced",
+    "status": "Closed"
+  },
+  {
+    "record_id": "MR-00495",
+    "asset_id": "GEN-40-01",
+    "date": "2026-05-20",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 5624,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00496",
+    "asset_id": "GEN-40-01",
+    "date": "2026-09-01",
+    "record_type": "Work note",
+    "run_hours_at": 5756,
+    "description": "Battery terminals cleaned and greased, electrolyte topped up. No load test this visit.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00497",
+    "asset_id": "GEN-40-01",
+    "date": "2026-09-20",
+    "record_type": "Deferred defect",
+    "run_hours_at": 5780,
+    "description": "Exhaust flex joint cracked; deferred to next PM visit",
+    "status": "Open"
+  },
+  {
+    "record_id": "MR-00498",
+    "asset_id": "GEN-40-01",
+    "date": "2026-10-02",
+    "record_type": "Work note",
+    "run_hours_at": 5795,
+    "description": "Vidange moteur faite, filtre à huile neuf, niveau au maximum.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00499",
+    "asset_id": "GEN-40-01",
+    "date": "2026-10-02",
+    "record_type": "Work note",
+    "run_hours_at": 5795,
+    "description": "Filtres à carburant : remplacement prévu mais pièces non disponibles. À refaire.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00500",
+    "asset_id": "GEN-40-01",
+    "date": "2026-11-02",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 5920,
+    "description": "Load bank test started; stopped at 50% load after a coolant temperature alarm. To be repeated.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00501",
+    "asset_id": "GEN-40-02",
+    "date": "2023-12-30",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 610,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00502",
+    "asset_id": "GEN-40-02",
+    "date": "2024-11-20",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 700,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00503",
+    "asset_id": "GEN-40-02",
+    "date": "2024-12-18",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 705,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00504",
+    "asset_id": "GEN-40-02",
+    "date": "2025-01-15",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 725,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00505",
+    "asset_id": "GEN-40-02",
+    "date": "2025-11-24",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 760,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00506",
+    "asset_id": "GEN-40-02",
+    "date": "2025-12-03",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 763,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00507",
+    "asset_id": "GEN-40-02",
+    "date": "2025-12-20",
+    "record_type": "Work note",
+    "run_hours_at": 768,
+    "description": "Filtres à carburant remplacés et décanteur purgé.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00508",
+    "asset_id": "GEN-40-02",
+    "date": "2026-02-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 775,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00509",
+    "asset_id": "GEN-40-02",
+    "date": "2026-06-01",
+    "record_type": "Work note",
+    "run_hours_at": 789,
+    "description": "Test de charge des batteries de démarrage : 12,3 V sous charge, conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00510",
+    "asset_id": "GEN-40-02",
+    "date": "2026-06-10",
+    "record_type": "Work note",
+    "run_hours_at": 790,
+    "description": "Oil level checked on the dipstick, topped up 1 L.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00511",
+    "asset_id": "GEN-40-02",
+    "date": "2026-08-05",
+    "record_type": "Deferred defect",
+    "run_hours_at": 797,
+    "description": "Block heater thermostat erratic; deferred to next PM visit",
+    "status": "Open"
+  },
+  {
+    "record_id": "MR-00512",
+    "asset_id": "GEN-40-02",
+    "date": "2026-09-14",
+    "record_type": "Work note",
+    "run_hours_at": 802,
+    "description": "Load bank run cut short after 20 minutes: load bank cable fault. To redo.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00513",
+    "asset_id": "GEN-40-03",
+    "date": "2024-03-01",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 1300,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00514",
+    "asset_id": "GEN-40-03",
+    "date": "2025-02-01",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 1700,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00515",
+    "asset_id": "GEN-40-03",
+    "date": "2025-07-01",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 1850,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00516",
+    "asset_id": "GEN-40-03",
+    "date": "2025-11-20",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 1989,
+    "description": "Load bank test stopped at 60% load: exhaust temperature high. To be redone.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00517",
+    "asset_id": "GEN-40-03",
+    "date": "2025-11-26",
+    "record_type": "Work note",
+    "run_hours_at": 1995,
+    "description": "Essai sur banc de charge à 75 % refait au complet, rien à signaler.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00518",
+    "asset_id": "GEN-40-03",
+    "date": "2025-12-01",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2000,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00519",
+    "asset_id": "GEN-40-03",
+    "date": "2026-05-26",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 2101,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00520",
+    "asset_id": "GEN-40-03",
+    "date": "2026-08-20",
+    "record_type": "Work note",
+    "run_hours_at": 2150,
+    "description": "Replaced both fuel filters and drained the water separator.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00521",
+    "asset_id": "GEN-40-03",
+    "date": "2026-10-05",
+    "record_type": "Deferred defect",
+    "run_hours_at": 2195,
+    "description": "Radiator cap seal perished; deferred to next PM visit",
+    "status": "Open"
+  },
+  {
+    "record_id": "MR-00522",
+    "asset_id": "GEN-40-03",
+    "date": "2026-11-10",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 2230,
+    "description": "Oil change started; drain plug thread stripped, old oil put back in. To redo once the sump plug is repaired.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00523",
+    "asset_id": "GEN-40-04",
+    "date": "2025-03-05",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 2100,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00524",
+    "asset_id": "GEN-40-04",
+    "date": "2025-06-10",
+    "record_type": "Work note",
+    "run_hours_at": 2650,
+    "description": "Test du liquide de refroidissement et inspection des durites : OK.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00525",
+    "asset_id": "GEN-40-04",
+    "date": "2025-10-15",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 2846,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00526",
+    "asset_id": "GEN-40-04",
+    "date": "2026-02-11",
+    "record_type": "Deferred defect",
+    "run_hours_at": 3029,
+    "description": "Fuel gauge sender reading low; replaced",
+    "status": "Closed"
+  },
+  {
+    "record_id": "MR-00527",
+    "asset_id": "GEN-40-04",
+    "date": "2026-06-02",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3200,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00528",
+    "asset_id": "GEN-40-04",
+    "date": "2026-08-01",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 3304,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00529",
+    "asset_id": "GEN-40-04",
+    "date": "2026-09-08",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3370,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00530",
+    "asset_id": "GEN-40-04",
+    "date": "2026-10-01",
+    "record_type": "Work note",
+    "run_hours_at": 3439,
+    "description": "Essai sur banc de charge arrêté après 40 min sur 60 : surchauffe de l'échappement. À refaire.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00531",
+    "asset_id": "GEN-40-04",
+    "date": "2026-10-22",
+    "record_type": "Deferred defect",
+    "run_hours_at": 3502,
+    "description": "Alternator fan guard bolt missing; deferred to next PM visit",
+    "status": "Open"
+  },
+  {
+    "record_id": "MR-00532",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-11-25",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00533",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-06-01",
+    "record_type": "Work note",
+    "description": "Inspection thermographique du transformateur réalisée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00534",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00535",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00536",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Power factor (tan delta) tests on all bushings, results in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00537",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-08-15",
+    "record_type": "Work note",
+    "description": "Cellule du moniteur de gaz dissous remplacée (capteur défectueux). Étalonnage à planifier avec le fournisseur.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00538",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-10-20",
+    "record_type": "Monitor calibration",
+    "description": "Span calibration of the online DGA monitor with reference gas.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00539",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2026-03-18",
+    "record_type": "Work note",
+    "description": "Operating mechanism stripped, cleaned and re-greased; trip and close times measured afterwards, within spec.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00540",
+    "asset_id": "GEN-40-05",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3980,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00541",
+    "asset_id": "GEN-40-05",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3980,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00542",
+    "asset_id": "GEN-40-05",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3980,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00543",
+    "asset_id": "GEN-40-05",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3980,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00544",
+    "asset_id": "GEN-40-05",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3980,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00545",
+    "asset_id": "GEN-40-05",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "run_hours_at": 3980,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00546",
+    "asset_id": "GEN-50-01",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00547",
+    "asset_id": "GEN-50-01",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00548",
+    "asset_id": "GEN-50-01",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00549",
+    "asset_id": "GEN-50-01",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00550",
+    "asset_id": "GEN-50-01",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00551",
+    "asset_id": "GEN-50-01",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00552",
+    "asset_id": "GEN-50-02",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00553",
+    "asset_id": "GEN-50-02",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00554",
+    "asset_id": "GEN-50-02",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00555",
+    "asset_id": "GEN-50-02",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00556",
+    "asset_id": "GEN-50-02",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00557",
+    "asset_id": "GEN-50-02",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00558",
+    "asset_id": "GEN-50-03",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00559",
+    "asset_id": "GEN-50-03",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00560",
+    "asset_id": "GEN-50-03",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00561",
+    "asset_id": "GEN-50-03",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00562",
+    "asset_id": "GEN-50-03",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00563",
+    "asset_id": "GEN-50-03",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00564",
+    "asset_id": "GEN-50-04",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00565",
+    "asset_id": "GEN-50-04",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00566",
+    "asset_id": "GEN-50-04",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00567",
+    "asset_id": "GEN-50-04",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00568",
+    "asset_id": "GEN-50-04",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00569",
+    "asset_id": "GEN-50-04",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00570",
+    "asset_id": "GEN-50-05",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00571",
+    "asset_id": "GEN-50-05",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00572",
+    "asset_id": "GEN-50-05",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00573",
+    "asset_id": "GEN-50-05",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00574",
+    "asset_id": "GEN-50-05",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00575",
+    "asset_id": "GEN-50-05",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00576",
+    "asset_id": "GEN-50-06",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00577",
+    "asset_id": "GEN-50-06",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00578",
+    "asset_id": "GEN-50-06",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00579",
+    "asset_id": "GEN-50-06",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00580",
+    "asset_id": "GEN-50-06",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00581",
+    "asset_id": "GEN-50-06",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00582",
+    "asset_id": "GEN-50-07",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00583",
+    "asset_id": "GEN-50-07",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00584",
+    "asset_id": "GEN-50-07",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00585",
+    "asset_id": "GEN-50-07",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00586",
+    "asset_id": "GEN-50-07",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00587",
+    "asset_id": "GEN-50-07",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00588",
+    "asset_id": "GEN-50-08",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00589",
+    "asset_id": "GEN-50-08",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00590",
+    "asset_id": "GEN-50-08",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00591",
+    "asset_id": "GEN-50-08",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00592",
+    "asset_id": "GEN-50-08",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00593",
+    "asset_id": "GEN-50-08",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00594",
+    "asset_id": "GEN-50-09",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00595",
+    "asset_id": "GEN-50-09",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00596",
+    "asset_id": "GEN-50-09",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00597",
+    "asset_id": "GEN-50-09",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00598",
+    "asset_id": "GEN-50-09",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00599",
+    "asset_id": "GEN-50-09",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00600",
+    "asset_id": "GEN-50-10",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00601",
+    "asset_id": "GEN-50-10",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00602",
+    "asset_id": "GEN-50-10",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00603",
+    "asset_id": "GEN-50-10",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00604",
+    "asset_id": "GEN-50-10",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00605",
+    "asset_id": "GEN-50-10",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00606",
+    "asset_id": "GEN-50-11",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 280,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00607",
+    "asset_id": "GEN-50-11",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 280,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00608",
+    "asset_id": "GEN-50-11",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 280,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00609",
+    "asset_id": "GEN-50-11",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 280,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00610",
+    "asset_id": "GEN-50-11",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 280,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00611",
+    "asset_id": "GEN-50-11",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 280,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00612",
+    "asset_id": "GEN-50-12",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 11780,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00613",
+    "asset_id": "GEN-50-12",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 11780,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00614",
+    "asset_id": "GEN-50-12",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 11780,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00615",
+    "asset_id": "GEN-50-12",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 11780,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00616",
+    "asset_id": "GEN-50-12",
+    "date": "2026-10-12",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 11780,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00617",
+    "asset_id": "GEN-50-12",
+    "date": "2026-10-12",
+    "record_type": "Work note",
+    "run_hours_at": 11780,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00618",
+    "asset_id": "GEN-50-04",
+    "date": "2025-11-30",
+    "record_type": "Repair",
+    "fix_code": "FIX-COOL-PUMP",
+    "run_hours_at": 3038,
+    "description": "Repair for INC-00019: Replace the coolant pump",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00619",
+    "asset_id": "GEN-50-02",
+    "date": "2026-02-15",
+    "record_type": "Repair",
+    "fix_code": "FIX-COOL-SERVICE",
+    "run_hours_at": 3072,
+    "description": "Repair for INC-00020: Clean the radiator, check the fan belt, thermostat and coolant level",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00620",
+    "asset_id": "GEN-50-05",
+    "date": "2026-06-25",
+    "record_type": "Work note",
+    "run_hours_at": 3131,
+    "description": "Changed the coolant (water) pump, bearing was rough.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00621",
+    "asset_id": "GEN-50-03",
+    "date": "2026-08-06",
+    "record_type": "Work note",
+    "run_hours_at": 3150,
+    "description": "Checked the AVR and adjusted its droop and voltage settings; no parts changed.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00622",
+    "asset_id": "GEN-50-03",
+    "date": "2026-04-14",
+    "record_type": "Work note",
+    "run_hours_at": 3099,
+    "description": "Pompe à eau du circuit de refroidissement remplacée, roulement bruyant.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00623",
+    "asset_id": "GEN-50-06",
+    "date": "2025-11-20",
+    "record_type": "Work note",
+    "run_hours_at": 3033,
+    "description": "Changed the coolant (water) pump, bearing was rough.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00624",
+    "asset_id": "GEN-50-08",
+    "date": "2026-09-09",
+    "record_type": "Work note",
+    "run_hours_at": 3165,
+    "description": "Coolant topped up, water pump checked for leaks: none found.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00625",
+    "asset_id": "CB-VDO-72-1",
+    "date": "2026-01-20",
+    "record_type": "Repair",
+    "fix_code": "FIX-CB-MECH-SERVICE",
+    "description": "Repair for INC-00024: Service and lubricate the operating mechanism; test trip and close times",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00626",
+    "asset_id": "CB-VDO-72-1",
+    "date": "2026-07-25",
+    "record_type": "Work note",
+    "description": "Operating mechanism stripped, cleaned and re-greased; trip and close times measured afterwards, within spec.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00627",
+    "asset_id": "GEN-40-06",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00628",
+    "asset_id": "GEN-40-06",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-FUEL",
+    "run_hours_at": 3180,
+    "description": "Fuel filters and water separator",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00629",
+    "asset_id": "GEN-40-06",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test de charge des batteries de démarrage : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00630",
+    "asset_id": "GEN-40-06",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00631",
+    "asset_id": "GEN-40-06",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-COOL",
+    "run_hours_at": 3180,
+    "description": "Coolant test and hose inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00632",
+    "asset_id": "GEN-40-06",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Set the valve clearances (tappets) to spec on all cylinders.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00633",
+    "asset_id": "T-SHE-500-T2",
+    "date": "2026-10-15",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00634",
+    "asset_id": "T-SHE-500-T2",
+    "date": "2026-08-16",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00635",
+    "asset_id": "T-SHE-500-T2",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Essai des relais de protection du transformateur par injection secondaire : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00636",
+    "asset_id": "T-SHE-500-T2",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00637",
+    "asset_id": "T-SHE-500-T2",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00638",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2021-09-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00639",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2024-11-25",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00640",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2025-03-20",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00641",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2025-06-03",
+    "record_type": "Work note",
+    "description": "Bushings washed and inspected, porcelain clean, no cracks or tracking.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00642",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2025-11-26",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00643",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2025-12-08",
+    "record_type": "Work note",
+    "description": "Main-tank oil sample drawn for the annual dissolved gas analysis and sent to the lab.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00644",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2026-07-14",
+    "record_type": "Work note",
+    "description": "Oil sample drawn for moisture (Karl Fischer) only, after the rain ingress check.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00645",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2026-10-14",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Essai des relais de protection interrompu : valise d'injection en panne. À reprendre.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00646",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2026-09-02",
+    "record_type": "Deferred defect",
+    "description": "Conservator breather silica gel saturated; deferred to next PM visit",
+    "status": "Open"
+  },
+  {
+    "record_id": "MR-00647",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2020-11-20",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00648",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2023-11-27",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00649",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2024-02-07",
+    "record_type": "Deferred defect",
+    "description": "Position indicator flag sticking; freed and adjusted",
+    "status": "Closed"
+  },
+  {
+    "record_id": "MR-00650",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2024-05-14",
+    "record_type": "Work note",
+    "description": "Lubrification du mécanisme de manœuvre effectuée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00651",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2025-11-26",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00652",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2025-12-20",
+    "record_type": "Work note",
+    "description": "Thermographie des bornes du disjoncteur, phases équilibrées.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00653",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2026-03-02",
+    "record_type": "Work note",
+    "description": "SF6 topped up to 0.60 MPa after the leak search; density monitor contacts checked.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00654",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2026-10-05",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing test abandoned: the travel transducer would not mount on the new linkage. To redo.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00655",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-11-26",
+    "record_type": "Work note",
+    "description": "Drew the yearly oil sample from the main tank and sent it to the lab for gas analysis.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00656",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-04-14",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00657",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00658",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-10-13",
+    "record_type": "Work note",
+    "description": "Inspection du changeur de prises en charge, contacts dans les tolérances.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00659",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-10-13",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00660",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-07-15",
+    "record_type": "Work note",
+    "description": "Capteur du moniteur de gaz dissous remplacé après une panne. Étalonnage à faire.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00661",
+    "asset_id": "GEN-40-07",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-OIL",
+    "run_hours_at": 3180,
+    "description": "Engine oil and filter change",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00662",
+    "asset_id": "GEN-40-07",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Replaced both fuel filters and drained the water separator bowl.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00663",
+    "asset_id": "GEN-40-07",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-BATT",
+    "run_hours_at": 3180,
+    "description": "Starting battery load test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00664",
+    "asset_id": "GEN-40-07",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-LOADBANK",
+    "run_hours_at": 3180,
+    "description": "Load bank test at 75% of rated load",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00665",
+    "asset_id": "GEN-40-07",
+    "date": "2026-10-09",
+    "record_type": "Work note",
+    "run_hours_at": 3180,
+    "description": "Test du liquide de refroidissement et inspection des durites : OK.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00666",
+    "asset_id": "GEN-40-07",
+    "date": "2026-10-09",
+    "record_type": "PM task",
+    "task_code": "PM-GEN-VALVE",
+    "run_hours_at": 3180,
+    "description": "Valve clearance adjustment",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00667",
+    "asset_id": "T-VDO-630-T5",
+    "date": "2026-10-15",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00668",
+    "asset_id": "T-VDO-630-T5",
+    "date": "2026-08-16",
+    "record_type": "Work note",
+    "description": "Thermography walk-round of the transformer done, no hot spots.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00669",
+    "asset_id": "T-VDO-630-T5",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00670",
+    "asset_id": "T-VDO-630-T5",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00671",
+    "asset_id": "T-VDO-630-T5",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Mesure du facteur de puissance des traversées : valeurs normales.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00672",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-10-15",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00673",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-08-16",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00674",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Secondary injection test of the transformer protection relays, all trip correctly.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00675",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00676",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00677",
+    "asset_id": "T-RIM-630-T8",
+    "date": "2026-10-15",
+    "record_type": "Work note",
+    "description": "Prélèvement annuel d'huile envoyé au laboratoire pour analyse des gaz dissous.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00678",
+    "asset_id": "T-RIM-630-T8",
+    "date": "2026-08-16",
+    "record_type": "PM task",
+    "task_code": "PM-TX-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00679",
+    "asset_id": "T-RIM-630-T8",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00680",
+    "asset_id": "T-RIM-630-T8",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Opened and inspected the tap changer diverter, contacts within wear limits.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00681",
+    "asset_id": "T-RIM-630-T8",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-BUSHING",
+    "description": "Bushing power factor test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00682",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2026-10-15",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OIL",
+    "description": "Oil sample for dissolved gas analysis",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00683",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2026-08-16",
+    "record_type": "Work note",
+    "description": "Inspection thermographique du transformateur réalisée.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00684",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-PROT",
+    "description": "Protection relay test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00685",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2026-10-10",
+    "record_type": "PM task",
+    "task_code": "PM-TX-OLTC",
+    "description": "Tap changer inspection",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00686",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2026-10-10",
+    "record_type": "Work note",
+    "description": "Power factor (tan delta) tests on all bushings, results in range.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00687",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2025-11-28",
+    "record_type": "Repair",
+    "fix_code": "FIX-TX-FAN-REPLACE",
+    "description": "Repair for INC-00026: Replace the failed fan motor or contactor",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00688",
+    "asset_id": "T-RIM-630-T3",
+    "date": "2025-11-30",
+    "record_type": "Work note",
+    "description": "Fan bank contactor burnt; fitted a new contactor and thermal overload, all fans run on manual and auto.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00689",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2025-11-09",
+    "record_type": "Work note",
+    "description": "Contacteur de commande des ventilateurs et relais thermique remplacés.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00690",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-08-18",
+    "record_type": "Work note",
+    "description": "Replaced the number 2 fan motor, noisy bearing; all fans tested on manual.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00691",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00692",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-08-07",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00693",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Essai de temps de manœuvre et de course : dans les tolérances.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00694",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00695",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-SF6",
+    "description": "SF6 density and moisture check",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00696",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-08-07",
+    "record_type": "Work note",
+    "description": "Infrared scan of the breaker terminals, all phases even.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00697",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00698",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-MECH",
+    "description": "Mechanism lubrication",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00699",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Contrôle de la densité SF6 et de l'humidité du gaz : conformes.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00700",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-08-07",
+    "record_type": "PM task",
+    "task_code": "PM-CB-IR",
+    "description": "Infrared survey",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00701",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-10-11",
+    "record_type": "PM task",
+    "task_code": "PM-CB-TIMING",
+    "description": "Timing and travel test",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00702",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-10-11",
+    "record_type": "Work note",
+    "description": "Lubricated the operating mechanism per the manual.",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00703",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2025-11-29",
+    "record_type": "Repair",
+    "fix_code": "FIX-SF6-LEAK-REPAIR",
+    "description": "Repair for INC-00029: Locate and repair the SF6 leak, then refill",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00704",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-02-15",
+    "record_type": "Repair",
+    "fix_code": "FIX-SF6-SEAL-KIT",
+    "description": "Repair for INC-00030: Replace the pole column seal kit, then refill with SF6",
+    "status": "Done"
+  },
+  {
+    "record_id": "MR-00705",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-09-20",
+    "record_type": "Work note",
+    "description": "Found the leak at a flange O-ring with the gas detector, replaced the O-ring and refilled to rated density.",
+    "status": "Done"
+  }
+]

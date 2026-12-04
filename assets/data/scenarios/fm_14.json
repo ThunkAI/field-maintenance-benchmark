@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_14",
+  "agent_identity": "fm_14",
+  "description": "The NX-120 transformer at Poste Champlain: the tap changer is stuck at position 9 and will not move on a raise command.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1114",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-26",
+        "AssetId": "",
+        "Message": "The NX-120 transformer at Poste Champlain: the tap changer is stuck at position 9 and will not move on a raise command.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-CHM-120-T1",
+        "asset_class": "TX",
+        "kind": "Service ticket",
+        "FaultCode": "TX-OLTC-FAULT",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 1",
+        "DGAFaultType": "No fault indicated",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-OLTC-OVERHAUL",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P2",
+        "DueBy": "2026-12-03",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "No asset id or serial: the site has three transformers and one NX-120.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

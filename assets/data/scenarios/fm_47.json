@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_47",
+  "agent_identity": "fm_47",
+  "description": "Infrared survey of T-TRV-315-T1 on 2026-11-22 (results not yet loaded in the EAM): HV bushing H1 31.0 °C against a 29.0 ",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1147",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-24",
+        "AssetId": "T-TRV-315-T1",
+        "Message": "Infrared survey of T-TRV-315-T1 on 2026-11-22 (results not yet loaded in the EAM): HV bushing H1 31.0 °C against a 29.0 °C reference, HV bushing H2 connector 52.0 °C against 30.0 °C, HV bushing H3 30.0 °C against 29.5 °C.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-TRV-315-T1",
+        "asset_class": "TX",
+        "kind": "Condition alert",
+        "FaultCode": "TX-HOT-CONNECTION",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 1",
+        "DGAFaultType": "No fault indicated",
+        "ThermalClass": "Serious",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-TX-RETORQUE",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P2",
+        "DueBy": "2026-12-01",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "The newest survey is in the alert, not the EAM; the EAM's older survey is normal.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

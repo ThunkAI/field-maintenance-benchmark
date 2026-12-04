@@ -1,0 +1,38 @@
+{
+  "scenario_id": "fm_29",
+  "agent_identity": "fm_29",
+  "description": "Revue trimestrielle de maintenance préventive du disjoncteur CB-GAT-145-2 selon son plan d'entretien.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1129",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-26",
+        "AssetId": "CB-GAT-145-2",
+        "Message": "Revue trimestrielle de maintenance préventive du disjoncteur CB-GAT-145-2 selon son plan d'entretien.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-GAT-145-2",
+        "asset_class": "CB",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [
+          "PM-CB-TIMING"
+        ],
+        "BundledItems": [
+          "PM-CB-TIMING"
+        ],
+        "ActionType": "Preventive",
+        "CampaignUnits": [],
+        "Severity": 2,
+        "Priority": "P4",
+        "DueBy": "2027-02-24",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Review request in French; a safety-critical task on a criticality-3 breaker is still P4.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

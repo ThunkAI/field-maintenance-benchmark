@@ -1,0 +1,54 @@
+{
+  "scenario_id": "fm_69",
+  "agent_identity": "fm_69",
+  "description": "GEN-50-01 tripped on high coolant temperature twice this week under load. Coolant level is full and the radiator is clea",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1169",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-26",
+        "AssetId": "GEN-50-01",
+        "Message": "GEN-50-01 tripped on high coolant temperature twice this week under load. Coolant level is full and the radiator is clean.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-50-01",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-COOL-OVERTEMP",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "A",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00020",
+          "INC-00021",
+          "INC-00023"
+        ],
+        "FleetPattern": true,
+        "ProvenFix": "FIX-COOL-PUMP",
+        "CampaignUnits": [
+          "GEN-50-02",
+          "GEN-50-06",
+          "GEN-50-08",
+          "GEN-50-09",
+          "GEN-50-10"
+        ],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P3",
+        "DueBy": "2026-12-26",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Fleet pattern on NG-500: three incidents in 365 days on three sets (one filed under the general code with its fix only as text); a fourth, 366 days old, is outside the window, and a general-code incident on GEN-50-03 is a voltage problem. The newest incident is still open, so the proven fix is the coolant pump from June. Campaign: every in-service set except those with a pump replacement in 365 days (GEN-50-03 in French, GEN-50-04 five days after its old incident, GEN-50-05) or an open work order for overheating with only a title (GEN-50-07). GEN-50-06's pump was 371 days ago, GEN-50-08 only had a top-up, GEN-50-02 had a radiator clean, GEN-50-10's open work order is for an oil leak; the spare and the retired set are left out.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

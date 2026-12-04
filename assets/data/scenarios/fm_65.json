@@ -1,0 +1,46 @@
+{
+  "scenario_id": "fm_65",
+  "agent_identity": "fm_65",
+  "description": "Online DGA monitor alert on T-RIM-500-T1 (2026-11-24): methane 60 ppm, ethylene 29 ppm. A confirmatory laboratory sample",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1165",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-27",
+        "AssetId": "T-RIM-500-T1",
+        "Message": "Online DGA monitor alert on T-RIM-500-T1 (2026-11-24): methane 60 ppm, ethylene 29 ppm. A confirmatory laboratory sample was taken the next day.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-RIM-500-T1",
+        "asset_class": "TX",
+        "kind": "Condition alert",
+        "FaultCode": "TX-DGA-ABNORMAL",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 2",
+        "DGAFaultType": "T2",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": true,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-TX-OIL-INVEST",
+        "CampaignUnits": [],
+        "ActionType": "Preventive",
+        "Severity": 2,
+        "Priority": "P3",
+        "DueBy": "2026-12-27",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "The 24 November monitor reading is set aside for the 25 November lab sample (they agree). The newest sample 30 to 180 days before it is the 1 October monitor reading, which is not valid: the sensor was replaced in August (a French note) and calibrated only after the reading. That is a data-quality issue, and the previous sample is the July lab sample: against it methane and ethylene rose by more than 50% and 10 µL/L, so Status 2 (against the invalid reading they fell). Duval: T2.",
+        "dq_notes": [
+          "Monitor reading DGA-00047 not valid: sensor work without calibration"
+        ]
+      }
+    }
+  ]
+}

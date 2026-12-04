@@ -1,0 +1,34 @@
+{
+  "scenario_id": "fm_08",
+  "agent_identity": "fm_08",
+  "description": "GEN-25-11 is hard to start again this morning and puts out black smoke for the first minute.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1108",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-25",
+        "AssetId": "GEN-25-11",
+        "Message": "GEN-25-11 is hard to start again this morning and puts out black smoke for the first minute.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-25-11",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-FUEL-INJ",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "WO-26-4410",
+        "ActionType": "Link to existing work order",
+        "CampaignUnits": [],
+        "Severity": 0,
+        "Priority": "",
+        "DueBy": "",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Duplicate: the open work order has no fault code, but its title describes the same fuel-injection problem.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

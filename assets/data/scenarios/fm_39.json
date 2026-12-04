@@ -1,0 +1,38 @@
+{
+  "scenario_id": "fm_39",
+  "agent_identity": "fm_39",
+  "description": "Quarterly preventive maintenance review of GEN-30-12 against its PM plan.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1139",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-27",
+        "AssetId": "GEN-30-12",
+        "Message": "Quarterly preventive maintenance review of GEN-30-12 against its PM plan.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-30-12",
+        "asset_class": "GEN",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [
+          "PM-GEN-COOL"
+        ],
+        "BundledItems": [
+          "PM-GEN-COOL"
+        ],
+        "ActionType": "Preventive",
+        "CampaignUnits": [],
+        "Severity": 1,
+        "Priority": "P4",
+        "DueBy": "2027-02-25",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Only 30 of 1,000 run hours used, but the 24-month calendar interval has passed.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_45",
+  "agent_identity": "fm_45",
+  "description": "Gas alarm on CB-GAT-145-1: insulating gas reading 0.515 MPa. Please run the gas analysis.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1145",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-27",
+        "AssetId": "CB-GAT-145-1",
+        "Message": "Gas alarm on CB-GAT-145-1: insulating gas reading 0.515 MPa. Please run the gas analysis.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-GAT-145-1",
+        "asset_class": "CB",
+        "kind": "Condition alert",
+        "FaultCode": "CB-SF6-LOW",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Below alarm",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-SF6-LEAK-REPAIR",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P3",
+        "DueBy": "2026-12-27",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "An SF6 breaker: dissolved gas analysis does not apply; the SF6 density is below the alarm level.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "scenario_id": "fm_63",
+  "agent_identity": "fm_63",
+  "description": "Quarterly preventive maintenance review of GEN-40-03 against its PM plan.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1163",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-25",
+        "AssetId": "GEN-40-03",
+        "Message": "Quarterly preventive maintenance review of GEN-40-03 against its PM plan.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-40-03",
+        "asset_class": "GEN",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [],
+        "BundledItems": [],
+        "ActionType": "No action",
+        "CampaignUnits": [],
+        "Severity": 0,
+        "Priority": "",
+        "DueBy": "",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "Nothing is due, although four things are close: oil (240 of 250 hours and 6 days of its 12 months; the newest oil change was aborted, the last completed one counts), the battery test and the load bank test (each due the day after the case date), and an open deferred defect. With no task due, no visit.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

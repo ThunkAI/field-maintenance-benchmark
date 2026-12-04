@@ -1,0 +1,50 @@
+{
+  "scenario_id": "fm_55",
+  "agent_identity": "fm_55",
+  "description": "SF6 density alarm on CB-MRB-25-3: 0.512 MPa.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1155",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-27",
+        "AssetId": "CB-MRB-25-3",
+        "Message": "SF6 density alarm on CB-MRB-25-3: 0.512 MPa.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-MRB-25-3",
+        "asset_class": "CB",
+        "kind": "Condition alert",
+        "FaultCode": "CB-SF6-LOW",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Below alarm",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [
+          "INC-00012",
+          "INC-00013"
+        ],
+        "FleetPattern": true,
+        "ProvenFix": "FIX-SF6-SEAL-KIT",
+        "CampaignUnits": [
+          "CB-TRV-25-4",
+          "CB-TRV-25-5"
+        ],
+        "ActionType": "Corrective",
+        "Severity": 3,
+        "Priority": "P3",
+        "DueBy": "2026-12-27",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "Third SF6 leak on the SB-25 model in a year, one filed under the general code: inspect the in-service breakers that have not had the seal kit (a gas top-up is not the fix); the spare is left out.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

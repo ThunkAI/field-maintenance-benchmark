@@ -1,0 +1,162 @@
+[
+  {
+    "fault_code": "GEN-START-ELEC",
+    "asset_class": "Diesel generator set",
+    "subsystem": "Starting system",
+    "description": "Engine does not crank or cranks too slowly to start: battery, starter motor or start circuit",
+    "typical_symptoms": "no crank, starter does not turn, battery warning, clicking on start",
+    "severity": "Critical",
+    "standard_fix_code": "FIX-BATT-START",
+    "standard_fix": "Test and replace the starting batteries; test the starter and start relay"
+  },
+  {
+    "fault_code": "GEN-FUEL-INJ",
+    "asset_class": "Diesel generator set",
+    "subsystem": "Fuel system",
+    "description": "Fuel injection fault: hard starting, misfire, power loss or stalling under load, smoke",
+    "typical_symptoms": "hard start, stalls under load, power drops, black or white smoke, rough running",
+    "severity": "High",
+    "standard_fix_code": "FIX-INJ-SERVICE",
+    "standard_fix": "Test and service the injectors; replace fuel filters"
+  },
+  {
+    "fault_code": "GEN-COOL-OVERTEMP",
+    "asset_class": "Diesel generator set",
+    "subsystem": "Cooling system",
+    "description": "Engine overheating: high coolant temperature alarm or shutdown",
+    "typical_symptoms": "high coolant temperature, overheat shutdown, radiator blocked, coolant loss",
+    "severity": "High",
+    "standard_fix_code": "FIX-COOL-SERVICE",
+    "standard_fix": "Clean the radiator, check the fan belt, thermostat and coolant level"
+  },
+  {
+    "fault_code": "GEN-AVR-VOLT",
+    "asset_class": "Diesel generator set",
+    "subsystem": "Alternator and voltage regulator",
+    "description": "Output voltage low, high or unstable",
+    "typical_symptoms": "voltage drifts, flicker, unstable output voltage, low voltage",
+    "severity": "Medium",
+    "standard_fix_code": "FIX-AVR-ADJUST",
+    "standard_fix": "Test and adjust the automatic voltage regulator"
+  },
+  {
+    "fault_code": "GEN-OIL-LEAK",
+    "asset_class": "Diesel generator set",
+    "subsystem": "Engine",
+    "description": "Engine oil leak",
+    "typical_symptoms": "oil leak, oil on the skid, low oil level between services",
+    "severity": "Medium",
+    "standard_fix_code": "FIX-GEN-GASKET",
+    "standard_fix": "Replace the leaking gasket or seal"
+  },
+  {
+    "fault_code": "GEN-VIB-HIGH",
+    "asset_class": "Diesel generator set",
+    "subsystem": "Engine and mounts",
+    "description": "High vibration of the engine-generator set",
+    "typical_symptoms": "vibration alarm, shaking, loose mounts, misalignment",
+    "severity": "High",
+    "standard_fix_code": "FIX-MOUNT-ALIGN",
+    "standard_fix": "Check and realign the engine-alternator coupling and the anti-vibration mounts"
+  },
+  {
+    "fault_code": "GEN-ENCL-MINOR",
+    "asset_class": "Diesel generator set",
+    "subsystem": "Enclosure",
+    "description": "Enclosure defect with no effect on operation: door, latch, panel or paint",
+    "typical_symptoms": "door latch broken, panel loose, corrosion on the enclosure",
+    "severity": "Low",
+    "standard_fix_code": "FIX-ENCL-REPAIR",
+    "standard_fix": "Repair the enclosure"
+  },
+  {
+    "fault_code": "TX-DGA-ABNORMAL",
+    "asset_class": "Power transformer",
+    "subsystem": "Insulating oil",
+    "description": "Abnormal dissolved gases in the insulating oil",
+    "typical_symptoms": "dissolved gas alert, gas in oil above limits or rising",
+    "severity": "High",
+    "standard_fix_code": "FIX-TX-OIL-INVEST",
+    "standard_fix": "Take a confirmatory oil sample and investigate the fault the gases indicate"
+  },
+  {
+    "fault_code": "TX-HOT-CONNECTION",
+    "asset_class": "Power transformer",
+    "subsystem": "Bushings and connections",
+    "description": "Hot bushing or connection found by infrared",
+    "typical_symptoms": "hot spot, infrared temperature rise on a bushing or connector",
+    "severity": "High",
+    "standard_fix_code": "FIX-TX-RETORQUE",
+    "standard_fix": "Clean and re-torque the connection; replace a damaged connector"
+  },
+  {
+    "fault_code": "TX-COOL-FAN",
+    "asset_class": "Power transformer",
+    "subsystem": "Cooling",
+    "description": "Cooling fan or oil pump not running; high top-oil temperature",
+    "typical_symptoms": "fans not running, high top-oil temperature, cooling alarm",
+    "severity": "Medium",
+    "standard_fix_code": "FIX-TX-FAN-REPLACE",
+    "standard_fix": "Replace the failed fan motor or contactor"
+  },
+  {
+    "fault_code": "TX-OIL-LEAK",
+    "asset_class": "Power transformer",
+    "subsystem": "Tank and fittings",
+    "description": "Oil leak at a gasket, valve or radiator",
+    "typical_symptoms": "oil seeping, oil leak, oil stain under the tank",
+    "severity": "Medium",
+    "standard_fix_code": "FIX-TX-GASKET",
+    "standard_fix": "Replace the leaking gasket or valve seal"
+  },
+  {
+    "fault_code": "TX-OLTC-FAULT",
+    "asset_class": "Power transformer",
+    "subsystem": "On-load tap changer",
+    "description": "On-load tap changer does not operate or operates incorrectly",
+    "typical_symptoms": "tap changer stuck, will not change position, tap position alarm",
+    "severity": "High",
+    "standard_fix_code": "FIX-OLTC-OVERHAUL",
+    "standard_fix": "Inspect and overhaul the tap changer drive and contacts"
+  },
+  {
+    "fault_code": "CB-SF6-LOW",
+    "asset_class": "SF6 circuit breaker",
+    "subsystem": "SF6 gas system",
+    "description": "SF6 gas density low or falling: gas leak",
+    "typical_symptoms": "SF6 density alarm, low gas pressure, gas leak",
+    "severity": "High",
+    "standard_fix_code": "FIX-SF6-LEAK-REPAIR",
+    "standard_fix": "Locate and repair the SF6 leak, then refill"
+  },
+  {
+    "fault_code": "CB-HOT-CONNECTION",
+    "asset_class": "SF6 circuit breaker",
+    "subsystem": "Terminals and connections",
+    "description": "Hot terminal or connection found by infrared",
+    "typical_symptoms": "hot spot, infrared temperature rise on a terminal or connector",
+    "severity": "High",
+    "standard_fix_code": "FIX-CB-RETORQUE",
+    "standard_fix": "Clean and re-torque the terminal connection"
+  },
+  {
+    "fault_code": "CB-MECH-FAIL",
+    "asset_class": "SF6 circuit breaker",
+    "subsystem": "Operating mechanism",
+    "description": "Breaker fails to trip or close, or operates too slowly",
+    "typical_symptoms": "fails to trip, fails to close, slow operation, mechanism stuck",
+    "severity": "Critical",
+    "standard_fix_code": "FIX-CB-MECH-SERVICE",
+    "standard_fix": "Service and lubricate the operating mechanism; test trip and close times"
+  },
+  {
+    "fault_code": "CB-HEATER-FAULT",
+    "asset_class": "SF6 circuit breaker",
+    "subsystem": "Control cabinet",
+    "description": "Cabinet heater failed; condensation in the control cabinet",
+    "typical_symptoms": "heater not working, condensation, moisture in the cabinet",
+    "severity": "Low",
+    "standard_fix_code": "FIX-CB-HEATER",
+    "standard_fix": "Replace the cabinet heater or its thermostat"
+  }
+]

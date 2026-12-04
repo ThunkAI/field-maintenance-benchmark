@@ -1,0 +1,3040 @@
+[
+  {
+    "reading_id": "RD-00001",
+    "asset_id": "GEN-60-01",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00002",
+    "asset_id": "GEN-60-01",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00003",
+    "asset_id": "GEN-60-02",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00004",
+    "asset_id": "GEN-60-02",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00005",
+    "asset_id": "GEN-60-03",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00006",
+    "asset_id": "GEN-60-03",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00007",
+    "asset_id": "GEN-60-04",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00008",
+    "asset_id": "GEN-60-04",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00009",
+    "asset_id": "GEN-60-05",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00010",
+    "asset_id": "GEN-60-05",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00011",
+    "asset_id": "GEN-60-06",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00012",
+    "asset_id": "GEN-60-06",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00013",
+    "asset_id": "GEN-10-01",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00014",
+    "asset_id": "GEN-10-01",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00015",
+    "asset_id": "GEN-10-02",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00016",
+    "asset_id": "GEN-10-02",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00017",
+    "asset_id": "GEN-10-03",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00018",
+    "asset_id": "GEN-10-03",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00019",
+    "asset_id": "GEN-10-04",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00020",
+    "asset_id": "GEN-10-04",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00021",
+    "asset_id": "GEN-10-05",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00022",
+    "asset_id": "GEN-10-05",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00023",
+    "asset_id": "GEN-10-06",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00024",
+    "asset_id": "GEN-10-06",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00025",
+    "asset_id": "GEN-15-01",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00026",
+    "asset_id": "GEN-15-01",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00027",
+    "asset_id": "GEN-15-02",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00028",
+    "asset_id": "GEN-15-02",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00029",
+    "asset_id": "GEN-15-03",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00030",
+    "asset_id": "GEN-15-03",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00031",
+    "asset_id": "GEN-15-04",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00032",
+    "asset_id": "GEN-15-04",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00035",
+    "asset_id": "GEN-15-06",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00036",
+    "asset_id": "GEN-15-06",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00037",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00038",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00039",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00040",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00041",
+    "asset_id": "CB-MRB-25-1",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00042",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00043",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00044",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00045",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00046",
+    "asset_id": "CB-MRB-25-2",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00049",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00050",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00051",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00052",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00053",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00054",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00055",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00056",
+    "asset_id": "CB-TRV-25-4",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00057",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00058",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00059",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00060",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00061",
+    "asset_id": "CB-TRV-25-5",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00062",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00063",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00064",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00065",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00066",
+    "asset_id": "CB-TRV-25-6",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00067",
+    "asset_id": "GEN-25-03",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00068",
+    "asset_id": "GEN-25-03",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00069",
+    "asset_id": "GEN-25-07",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00070",
+    "asset_id": "GEN-25-07",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00071",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-07-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00072",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-10-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00073",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00074",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00075",
+    "asset_id": "CB-LVL-145-2",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00076",
+    "asset_id": "T-SJR-120-T2",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00077",
+    "asset_id": "T-SJR-120-T2",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00078",
+    "asset_id": "T-SJR-120-T2",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00079",
+    "asset_id": "T-BRL-315-T1",
+    "date": "2026-08-19",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00080",
+    "asset_id": "T-BRL-315-T1",
+    "date": "2026-08-19",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00081",
+    "asset_id": "T-BRL-315-T1",
+    "date": "2026-08-19",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00082",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-07-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00083",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-10-24",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00084",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-08-05",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00085",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-08-05",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00086",
+    "asset_id": "CB-LVL-145-3",
+    "date": "2026-08-05",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00087",
+    "asset_id": "GEN-25-11",
+    "date": "2026-07-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00088",
+    "asset_id": "GEN-25-11",
+    "date": "2026-10-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00089",
+    "asset_id": "T-SJR-315-T3",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00090",
+    "asset_id": "T-SJR-315-T3",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00091",
+    "asset_id": "T-SJR-315-T3",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00092",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00093",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00094",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00095",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00096",
+    "asset_id": "CB-LVL-145-1",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00097",
+    "asset_id": "GEN-30-02",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00098",
+    "asset_id": "GEN-30-02",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00099",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-07-27",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00100",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-10-25",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00101",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-08-06",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00102",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-08-06",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00103",
+    "asset_id": "CB-SFL-145-1",
+    "date": "2026-08-06",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00104",
+    "asset_id": "GEN-25-41",
+    "date": "2026-07-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00105",
+    "asset_id": "GEN-25-41",
+    "date": "2026-10-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00106",
+    "asset_id": "T-CHM-120-T1",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00107",
+    "asset_id": "T-CHM-120-T1",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00108",
+    "asset_id": "T-CHM-120-T1",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00109",
+    "asset_id": "GEN-30-05",
+    "date": "2026-07-30",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00110",
+    "asset_id": "GEN-30-05",
+    "date": "2026-10-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00111",
+    "asset_id": "GEN-30-03",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00112",
+    "asset_id": "GEN-30-03",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00113",
+    "asset_id": "GEN-30-08",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00114",
+    "asset_id": "GEN-30-08",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00115",
+    "asset_id": "GEN-25-19",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00116",
+    "asset_id": "GEN-25-19",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00117",
+    "asset_id": "GEN-25-22",
+    "date": "2026-07-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00118",
+    "asset_id": "GEN-25-22",
+    "date": "2026-10-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00119",
+    "asset_id": "GEN-25-30",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00120",
+    "asset_id": "GEN-25-30",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00121",
+    "asset_id": "GEN-25-31",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00122",
+    "asset_id": "GEN-25-31",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00123",
+    "asset_id": "GEN-30-11",
+    "date": "2026-07-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00124",
+    "asset_id": "GEN-30-11",
+    "date": "2026-10-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00125",
+    "asset_id": "GEN-25-33",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00126",
+    "asset_id": "GEN-25-33",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00130",
+    "asset_id": "T-TRV-120-T1",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00131",
+    "asset_id": "T-TRV-120-T1",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00132",
+    "asset_id": "T-TRV-120-T1",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00133",
+    "asset_id": "GEN-25-35",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00134",
+    "asset_id": "GEN-25-35",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00135",
+    "asset_id": "GEN-25-36",
+    "date": "2026-07-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00136",
+    "asset_id": "GEN-25-36",
+    "date": "2026-10-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00137",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2026-07-29",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00138",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2026-10-27",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00139",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2026-08-08",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00140",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2026-08-08",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00141",
+    "asset_id": "CB-GAT-145-2",
+    "date": "2026-08-08",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00142",
+    "asset_id": "T-MRB-120-T2",
+    "date": "2026-08-19",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00143",
+    "asset_id": "T-MRB-120-T2",
+    "date": "2026-08-19",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00144",
+    "asset_id": "T-MRB-120-T2",
+    "date": "2026-08-19",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00145",
+    "asset_id": "T-MRB-120-T3",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00146",
+    "asset_id": "T-MRB-120-T3",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00147",
+    "asset_id": "T-MRB-120-T3",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00148",
+    "asset_id": "GEN-25-38",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00149",
+    "asset_id": "GEN-25-38",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00150",
+    "asset_id": "CB-LVL-145-5",
+    "date": "2026-07-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00151",
+    "asset_id": "CB-LVL-145-5",
+    "date": "2026-10-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00155",
+    "asset_id": "GEN-25-39",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00156",
+    "asset_id": "GEN-25-39",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00157",
+    "asset_id": "T-CHM-315-T2",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00158",
+    "asset_id": "T-CHM-315-T2",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00159",
+    "asset_id": "T-CHM-315-T2",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00160",
+    "asset_id": "GEN-25-40",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00161",
+    "asset_id": "GEN-25-40",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00162",
+    "asset_id": "GEN-25-42",
+    "date": "2026-07-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00163",
+    "asset_id": "GEN-25-42",
+    "date": "2026-10-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00164",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2026-07-29",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00165",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2026-10-27",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00166",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2026-08-08",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00167",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2026-08-08",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00168",
+    "asset_id": "CB-SFL-145-2",
+    "date": "2026-08-08",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00169",
+    "asset_id": "GEN-30-12",
+    "date": "2026-07-30",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00170",
+    "asset_id": "GEN-30-12",
+    "date": "2026-10-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00171",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00172",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00173",
+    "asset_id": "T-GAT-120-T3",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00174",
+    "asset_id": "T-BRL-315-T2",
+    "date": "2026-08-15",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00175",
+    "asset_id": "T-SJR-315-T4",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00176",
+    "asset_id": "T-CHM-315-T3",
+    "date": "2026-08-17",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00177",
+    "asset_id": "T-LVL-315-T1",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00178",
+    "asset_id": "CB-GAT-145-1",
+    "date": "2026-08-24",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.598,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00179",
+    "asset_id": "CB-GAT-145-1",
+    "date": "2026-11-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.515,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00180",
+    "asset_id": "CB-GAT-145-1",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00181",
+    "asset_id": "CB-SJR-145-1",
+    "date": "2026-09-22",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.6,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00182",
+    "asset_id": "CB-SJR-145-1",
+    "date": "2026-11-21",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.555,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00183",
+    "asset_id": "CB-SJR-145-1",
+    "date": "2026-08-05",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00184",
+    "asset_id": "T-TRV-315-T1",
+    "date": "2026-05-08",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 30.5,
+    "reference_value": 29.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00185",
+    "asset_id": "T-TRV-315-T1",
+    "date": "2026-05-08",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00186",
+    "asset_id": "T-TRV-315-T1",
+    "date": "2026-05-08",
+    "kind": "Infrared",
+    "component": "HV bushing H3",
+    "value": 30.0,
+    "reference_value": 29.5,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00187",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-07-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00188",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-10-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00189",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-11-24",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 25.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00190",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-11-24",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 31.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00191",
+    "asset_id": "CB-LVL-145-4",
+    "date": "2026-11-24",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00192",
+    "asset_id": "T-GAT-315-T2",
+    "date": "2026-11-25",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 78.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00193",
+    "asset_id": "T-GAT-315-T2",
+    "date": "2026-11-25",
+    "kind": "Infrared",
+    "component": "LV connection X2",
+    "value": 32.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00194",
+    "asset_id": "GEN-25-44",
+    "date": "2026-09-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 7.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00195",
+    "asset_id": "GEN-25-44",
+    "date": "2026-11-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 13.2,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00196",
+    "asset_id": "GEN-25-45",
+    "date": "2026-09-23",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 5.8,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00197",
+    "asset_id": "GEN-25-45",
+    "date": "2026-11-22",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 8.6,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00198",
+    "asset_id": "GEN-25-46",
+    "date": "2026-09-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 7.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00199",
+    "asset_id": "GEN-25-46",
+    "date": "2026-11-23",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 7.4,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00200",
+    "asset_id": "T-SJR-120-T5",
+    "date": "2026-08-17",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00201",
+    "asset_id": "T-TRV-120-T2",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00202",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-08-29",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.596,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00203",
+    "asset_id": "CB-MRB-25-3",
+    "date": "2026-11-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.512,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00204",
+    "asset_id": "GEN-15-05",
+    "date": "2026-09-23",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 6.1,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00205",
+    "asset_id": "GEN-15-05",
+    "date": "2026-11-22",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 8.7,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00206",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-07-27",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00207",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-10-25",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00208",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-11-23",
+    "kind": "Infrared",
+    "component": "Borne phase A",
+    "value": 24.0,
+    "reference_value": 23.5,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00209",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-11-23",
+    "kind": "Infrared",
+    "component": "Borne phase B",
+    "value": 41.5,
+    "reference_value": 23.5,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00210",
+    "asset_id": "CB-TRV-145-3",
+    "date": "2026-11-23",
+    "kind": "Infrared",
+    "component": "Borne phase C",
+    "value": 24.0,
+    "reference_value": 23.5,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00211",
+    "asset_id": "T-LVL-120-T2",
+    "date": "2026-08-17",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00212",
+    "asset_id": "T-SFL-120-T1",
+    "date": "2026-08-18",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00213",
+    "asset_id": "T-BRL-120-T3",
+    "date": "2026-11-07",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00214",
+    "asset_id": "T-BRL-120-T3",
+    "date": "2026-11-07",
+    "kind": "Infrared",
+    "component": "LV connection X3",
+    "value": 55.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00215",
+    "asset_id": "GEN-40-01",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00216",
+    "asset_id": "GEN-40-01",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00217",
+    "asset_id": "GEN-40-02",
+    "date": "2026-07-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00218",
+    "asset_id": "GEN-40-02",
+    "date": "2026-10-25",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00219",
+    "asset_id": "GEN-40-03",
+    "date": "2026-07-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00220",
+    "asset_id": "GEN-40-03",
+    "date": "2026-10-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00221",
+    "asset_id": "GEN-40-04",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00222",
+    "asset_id": "GEN-40-04",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00223",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-06-01",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00224",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-06-01",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00225",
+    "asset_id": "T-RIM-500-T1",
+    "date": "2026-06-01",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00226",
+    "asset_id": "CB-VDO-72-1",
+    "date": "2026-03-12",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00227",
+    "asset_id": "CB-VDO-72-1",
+    "date": "2026-03-12",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00228",
+    "asset_id": "CB-VDO-72-1",
+    "date": "2026-03-12",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00229",
+    "asset_id": "CB-VDO-72-1",
+    "date": "2026-05-02",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.556,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00230",
+    "asset_id": "CB-VDO-72-1",
+    "date": "2026-10-14",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.5505,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00231",
+    "asset_id": "CB-VDO-72-1",
+    "date": "2026-11-20",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.541,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00232",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2024-02-20",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00233",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2024-02-20",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00234",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2024-02-20",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00235",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2025-02-11",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 38.6,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00236",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2025-02-11",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 36.9,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00237",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2025-02-11",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00238",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2026-04-10",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.59,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00239",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2026-09-01",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.574,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00240",
+    "asset_id": "CB-DRU-72-2",
+    "date": "2026-11-15",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.574,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00241",
+    "asset_id": "GEN-40-05",
+    "date": "2026-11-21",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 7.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00242",
+    "asset_id": "GEN-40-05",
+    "date": "2026-06-03",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 4.4,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00243",
+    "asset_id": "GEN-40-05",
+    "date": "2026-09-28",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 4.86,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00244",
+    "asset_id": "GEN-50-01",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00245",
+    "asset_id": "GEN-50-01",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00246",
+    "asset_id": "GEN-50-02",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00247",
+    "asset_id": "GEN-50-02",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00248",
+    "asset_id": "GEN-50-03",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00249",
+    "asset_id": "GEN-50-03",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00250",
+    "asset_id": "GEN-50-04",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00251",
+    "asset_id": "GEN-50-04",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00252",
+    "asset_id": "GEN-50-05",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00253",
+    "asset_id": "GEN-50-05",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00254",
+    "asset_id": "GEN-50-06",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00255",
+    "asset_id": "GEN-50-06",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00256",
+    "asset_id": "GEN-50-07",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00257",
+    "asset_id": "GEN-50-07",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00258",
+    "asset_id": "GEN-50-08",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00259",
+    "asset_id": "GEN-50-08",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00260",
+    "asset_id": "GEN-50-09",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00261",
+    "asset_id": "GEN-50-09",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00262",
+    "asset_id": "GEN-50-10",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00263",
+    "asset_id": "GEN-50-10",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00264",
+    "asset_id": "GEN-50-11",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00265",
+    "asset_id": "GEN-50-11",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00266",
+    "asset_id": "GEN-50-12",
+    "date": "2026-07-29",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00267",
+    "asset_id": "GEN-50-12",
+    "date": "2026-10-27",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00268",
+    "asset_id": "CB-SHE-72-3",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00269",
+    "asset_id": "CB-SHE-72-3",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00270",
+    "asset_id": "CB-SHE-72-3",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00271",
+    "asset_id": "CB-SHE-72-3",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00272",
+    "asset_id": "CB-SHE-72-3",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00273",
+    "asset_id": "CB-SHE-72-4",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00274",
+    "asset_id": "CB-SHE-72-4",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00275",
+    "asset_id": "CB-SHE-72-4",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00276",
+    "asset_id": "CB-SHE-72-4",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00277",
+    "asset_id": "CB-SHE-72-4",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00278",
+    "asset_id": "CB-RIM-72-5",
+    "date": "2026-07-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00279",
+    "asset_id": "CB-RIM-72-5",
+    "date": "2026-10-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00280",
+    "asset_id": "CB-RIM-72-5",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00281",
+    "asset_id": "CB-RIM-72-5",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00282",
+    "asset_id": "CB-RIM-72-5",
+    "date": "2026-08-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00283",
+    "asset_id": "GEN-40-06",
+    "date": "2026-07-26",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.9,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00284",
+    "asset_id": "GEN-40-06",
+    "date": "2026-10-24",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 3.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00285",
+    "asset_id": "T-SHE-500-T2",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00286",
+    "asset_id": "T-SHE-500-T2",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00287",
+    "asset_id": "T-SHE-500-T2",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00291",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2026-07-29",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00292",
+    "asset_id": "CB-VDO-90-1",
+    "date": "2026-10-27",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00296",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2025-07-10",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 50.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00297",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2025-07-10",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00298",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2025-07-10",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 32.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00299",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-04-14",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 37.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00300",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-04-14",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00301",
+    "asset_id": "T-DRU-630-T4",
+    "date": "2026-04-14",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 32.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00302",
+    "asset_id": "GEN-40-07",
+    "date": "2026-02-16",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 2.8,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00303",
+    "asset_id": "GEN-40-07",
+    "date": "2026-08-10",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 5.0,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00304",
+    "asset_id": "GEN-40-07",
+    "date": "2026-11-07",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 9.6,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00305",
+    "asset_id": "GEN-40-07",
+    "date": "2026-11-21",
+    "kind": "Vibration",
+    "component": "Engine block, non-drive end",
+    "value": 9.2,
+    "unit": "mm/s RMS"
+  },
+  {
+    "reading_id": "RD-00306",
+    "asset_id": "T-VDO-630-T5",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00307",
+    "asset_id": "T-VDO-630-T5",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00308",
+    "asset_id": "T-VDO-630-T5",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00309",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00310",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00311",
+    "asset_id": "T-SHE-630-T6",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00312",
+    "asset_id": "T-RIM-630-T8",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00313",
+    "asset_id": "T-RIM-630-T8",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00314",
+    "asset_id": "T-RIM-630-T8",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00315",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H1",
+    "value": 31.0,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00316",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "HV bushing H2",
+    "value": 30.5,
+    "reference_value": 30.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00317",
+    "asset_id": "T-DRU-630-T9",
+    "date": "2026-08-16",
+    "kind": "Infrared",
+    "component": "LV connection X1",
+    "value": 33.0,
+    "reference_value": 31.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00318",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-07-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00319",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-10-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00320",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00321",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00322",
+    "asset_id": "CB-SHE-90-3",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00323",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-07-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00324",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-10-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00325",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00326",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00327",
+    "asset_id": "CB-DRU-90-4",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00328",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-07-28",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.602,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00329",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-10-26",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.601,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00330",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00331",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00332",
+    "asset_id": "CB-RIM-90-5",
+    "date": "2026-08-07",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00333",
+    "asset_id": "CB-RIM-90-2",
+    "date": "2026-06-09",
+    "kind": "Infrared",
+    "component": "Terminal phase A",
+    "value": 24.0,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00334",
+    "asset_id": "CB-RIM-90-2",
+    "date": "2026-06-09",
+    "kind": "Infrared",
+    "component": "Terminal phase B",
+    "value": 24.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00335",
+    "asset_id": "CB-RIM-90-2",
+    "date": "2026-06-09",
+    "kind": "Infrared",
+    "component": "Terminal phase C",
+    "value": 23.5,
+    "reference_value": 23.0,
+    "unit": "°C"
+  },
+  {
+    "reading_id": "RD-00336",
+    "asset_id": "CB-RIM-90-2",
+    "date": "2026-05-12",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.6,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00337",
+    "asset_id": "CB-RIM-90-2",
+    "date": "2026-10-30",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.556,
+    "unit": "MPa"
+  },
+  {
+    "reading_id": "RD-00338",
+    "asset_id": "CB-RIM-90-2",
+    "date": "2026-11-24",
+    "kind": "SF6 density",
+    "component": "Gas density monitor",
+    "value": 0.515,
+    "unit": "MPa"
+  }
+]

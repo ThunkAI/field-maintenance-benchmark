@@ -1,0 +1,39 @@
+{
+  "scenario_id": "fm_25",
+  "agent_identity": "fm_25",
+  "description": "Quarterly preventive maintenance review of T-GAT-315-T1 against its PM plan.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1125",
+        "CaseType": "Scheduled PM review",
+        "ReceivedDate": "2026-11-27",
+        "AssetId": "T-GAT-315-T1",
+        "Message": "Quarterly preventive maintenance review of T-GAT-315-T1 against its PM plan.",
+        "ReportedBy": "PM scheduler"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-GAT-315-T1",
+        "asset_class": "TX",
+        "kind": "Scheduled PM review",
+        "FaultCode": "None",
+        "PMTasksDue": [
+          "PM-TX-PROT"
+        ],
+        "BundledItems": [
+          "PM-TX-IR",
+          "PM-TX-PROT"
+        ],
+        "ActionType": "Preventive",
+        "CampaignUnits": [],
+        "Severity": 2,
+        "Priority": "P2",
+        "DueBy": "2026-12-04",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "A safety-critical task on a criticality-5 transformer without N-1 redundancy: P2 and engineer approval.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_13",
+  "agent_identity": "fm_13",
+  "description": "Oil leak on the NG-250 standby set at the Blainville depot. The nameplate is worn; the serial reads NG250-21878. Oil on ",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1113",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-25",
+        "AssetId": "GEN-25-14",
+        "Message": "Oil leak on the NG-250 standby set at the Blainville depot. The nameplate is worn; the serial reads NG250-21878. Oil on the skid under the engine.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "GEN-25-41",
+        "asset_class": "GEN",
+        "kind": "Service ticket",
+        "FaultCode": "GEN-OIL-LEAK",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Not applicable",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "A",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-GEN-GASKET",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 2,
+        "Priority": "P4",
+        "DueBy": "2027-02-23",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "The asset id matches no asset and the serial number has one character wrong; one NG-250 set's serial differs from it by one character.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

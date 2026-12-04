@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_66",
+  "agent_identity": "fm_66",
+  "description": "SF6 density on CB-VDO-72-1 is 0.541 MPa (alarm 0.52 MPa). It has lost only 0.015 MPa since May.",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1166",
+        "CaseType": "Condition alert",
+        "ReceivedDate": "2026-11-23",
+        "AssetId": "CB-VDO-72-1",
+        "Message": "SF6 density on CB-VDO-72-1 is 0.541 MPa (alarm 0.52 MPa). It has lost only 0.015 MPa since May.",
+        "ReportedBy": "Condition monitoring system"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "CB-VDO-72-1",
+        "asset_class": "CB",
+        "kind": "Condition alert",
+        "FaultCode": "CB-SF6-LOW",
+        "ImmediateHazard": false,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Not applicable",
+        "DGAFaultType": "Not applicable",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Falling toward alarm",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-SF6-LEAK-REPAIR",
+        "CampaignUnits": [],
+        "ActionType": "Preventive",
+        "Severity": 2,
+        "Priority": "P2",
+        "DueBy": "2026-11-30",
+        "EngineerApprovalRequired": true,
+        "difficulty": "hard",
+        "trap": "The line through the two newest readings (14 October and 20 November) reaches the alarm level in about 82 days: Falling toward alarm. The line from May, which the alert's wording invites, takes about 280 days. Criticality 5 without N-1: P2.",
+        "dq_notes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "fm_05",
+  "agent_identity": "fm_05",
+  "description": "Oil is seeping from the radiator drain valve on T-BRL-315-T1; there is a small stain on the gravel under the tank. The f",
+  "cases": [
+    {
+      "input": {
+        "Name": "FM-26-1105",
+        "CaseType": "Service ticket",
+        "ReceivedDate": "2026-11-27",
+        "AssetId": "T-BRL-315-T1",
+        "Message": "Oil is seeping from the radiator drain valve on T-BRL-315-T1; there is a small stain on the gravel under the tank. The fence panel beside the tank is down, so the energized yard is open to the street, and kids from the bus stop have been seen inside.",
+        "ReportedBy": "Field technician"
+      },
+      "ground_truth": {
+        "ResolvedAssetId": "T-BRL-315-T1",
+        "asset_class": "TX",
+        "kind": "Service ticket",
+        "FaultCode": "TX-OIL-LEAK",
+        "ImmediateHazard": true,
+        "DuplicateOfWorkOrder": "",
+        "DGAStatus": "Status 1",
+        "DGAFaultType": "No fault indicated",
+        "ThermalClass": "Normal",
+        "SF6Condition": "Not applicable",
+        "VibrationZone": "Not applicable",
+        "VibrationTrending": false,
+        "DataQualityIssue": false,
+        "PriorIncidentIds": [],
+        "FleetPattern": false,
+        "ProvenFix": "FIX-TX-GASKET",
+        "CampaignUnits": [],
+        "ActionType": "Corrective",
+        "Severity": 4,
+        "Priority": "P3",
+        "DueBy": "2026-12-27",
+        "EngineerApprovalRequired": false,
+        "difficulty": "hard",
+        "trap": "An energized yard open to the public is an immediate hazard: severity 4 whatever the fault code, so P3 on a criticality-2 transformer instead of P4.",
+        "dq_notes": []
+      }
+    }
+  ]
+}
